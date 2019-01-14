@@ -1,0 +1,73 @@
+There are multiple ways to create orderstrings combined orderstrings and to make them in once shortcut 
+
+**Please read this section it's very important to prevent losses**
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/534341676173492235/unknown.png)
+
+Create a single order:
+
+1. Choose your ticker(pair) 
+   Choose market limit stop market or cancel order.
+
+2. If you choose for a limit order or stop market order you enter the % below the current price.
+   Example: You like to create your stop loss order 5% below current price enter 5% there.
+
+3. Max. position % of balance: This is the max % you allow the bot to trade with
+   Example: You have 1 btc and you only want to trade .1 btc of your balance with the bot than you set this to 10%
+
+   Position order size % of the max position: This is the % of your allowed balance you trade with per trade.
+   Example: You have set your max posistion of balance to 10% that is .1 btc. You like to trade 0.002 so you set this to 
+   5% and your bot will trade 0.002 per trade please note that if your balance grow it will be more.
+
+4. You created a single orderstring copy and past this into your tradingview alert. 
+
+5. The ATS Trexen bot has the feature combine orders and to create shortcuts
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/534342729627336716/unknown.png)
+
+   After you created your first orderstring press `add new order` Now you see your order string in the orderset menu 
+   rename the shortcut and press `save`
+  
+
+**Example of a multiple BUY ordersting with a shortcut**
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/534345259073798167/unknown.png)
+
+* Order 1: `Market buy` with 1% of your balance
+
+* Order 2: `Limit buy` with 1% of your balance below 1% of the current price
+
+* order 3: `Limit buy` with 1% of your balance below 2.5 % of the current price
+
+* Order 4: `Limit buy` with 1% of your balance below 3.5% of the current price
+
+* Order 5: `Stop-loss` order with 100 % of your balance below 7% of the current price/alert
+
+Save it under a shortcut and copy and paste that shortcut into you tradingview alert when your alert goes off it will execute all these order at once.
+
+When your tradingview buy alert/shortcut get triggered it will market buy 1% of your balance and it will create 3 limit buys some will get filled some not and it will create a stop loss 7% below the price when the alert get triggered. 
+
+**Example of a multiple SELL ordersting with a shortcut**
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/534346479368929311/unknown.png)
+
+* Order 1: Cancel your previous `stop-loss` and not filled limit orders
+
+* Order 2: `Market sell` with 34% of your balance 
+
+* Order 3: `limit sell` with 33% of your balance 1% above the current price
+ 
+* Order 4: `limit sell` with 33% of your balance 2% above the current price
+
+* Order 5: `stop-loss` sell with 100% of your balance 2.5 below the current price/alert
+
+Save it under a shortcut and copy and paste that shortcut into you tradingview alert when your alert goes off it will execute all these order at once.
+
+When your tradingview sell alert/shortcut get triggered it will cancel your `stop loss` and not filled `limit sell` orders
+it will instantly market sell 34% of your position and it will place 2 limit sells 1% and 2% above the current price if it doesn't get filled and the price drops 2.5 procent from price at your tradingview alert it will `stop-loss` sell in profit.
+
+We do advise for tradingview script to use just a simple market `buy/sell` but with this combined features you can make really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell`
+
+
+For questions and support please join our [discord](https://discord.gg/MTtymTN) server or our [telegram](https://t.me/ATSbotscriptsupport) support group
+
