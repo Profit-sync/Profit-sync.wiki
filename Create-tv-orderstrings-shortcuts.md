@@ -1,4 +1,4 @@
-There are multiple ways to create orderstrings combined orderstrings and to make them in once shortcut 
+There are multiple ways to create orderstrings combined orderstrings and to make them in one shortcut 
 
 **Please read this section it's very important to prevent losses**
 
@@ -7,10 +7,10 @@ There are multiple ways to create orderstrings combined orderstrings and to make
 Create a single order:
 
 1. Choose your ticker(pair) 
-   Choose market limit stop market or cancel order.
+   Choose market `limit-stop` market or `cancel` order.
 
-2. If you choose for a limit order or stop market order you enter the % below the current price.
-   Example: You like to create your stop loss order 5% below current price enter 5% there.
+2. If you choose for a `limit buy/sell` order or `stop-limit` market order you enter the % below the current price.
+   Example: You like to create your `stop-loss` order 5% below current price enter 5% there.
 
 3. Max. position % of balance: This is the max % you allow the bot to trade with
    Example: You have 1 btc and you only want to trade .1 btc of your balance with the bot than you set this to 10%
