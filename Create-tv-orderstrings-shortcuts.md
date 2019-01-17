@@ -1,4 +1,4 @@
-There are multiple ways to create orderstrings combined orderstrings and to make them in one shortcut 
+There are multiple ways to create orderstrings combined orderstrings in one orderset/shortcut or just one market/limit buy per orderset. The ATS Trexen Bot is a very smart bot than can handle multiple orders on one tradingview alert in this section you can read how to create a multiple orderset and how it exactly works.
 
 **Please read this section it's very important to prevent losses**
 
@@ -66,7 +66,7 @@ Save it under a shortcut and copy and paste that shortcut into you tradingview a
 When your tradingview sell alert/shortcut get triggered it will cancel your `stop loss` and not filled `limit sell` orders
 it will instantly market sell 34% of your position and it will place 2 limit sells 1% and 2% above the current price if it doesn't get filled and the price drops 2.5 procent from price at your tradingview alert it will `stop-loss` sell in profit.
 
-We do advise for tradingview script to use just a simple market `buy/sell` but with this combined features you can make really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell`
+We do advise for tradingview scripts to use just a simple market `buy/sell` but with this combined features you can make really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell` If you are not sure about your setting just simple add a stop-loss trigger to the order set at a percentage at your buy alert. Never forget if you do this to always cancel your orders in your orderset before you execute a market/limit sell.
 
 
 For questions and support please join our [discord](https://discord.gg/MTtymTN) server or our [telegram](https://t.me/ATSbotscriptsupport) support group
