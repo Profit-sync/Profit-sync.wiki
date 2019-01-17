@@ -1,4 +1,4 @@
-There are multiple ways to create orderstrings combined orderstrings in one orderset/shortcut or just one market/limit buy per orderset. The ATS Trexen Bot is a very smart bot than can handle multiple orders on one tradingview alert in this section you can read how to create a multiple orderset and how it exactly works.
+There are multiple ways to create orderstrings: combined orderstrings in one orderset/shortcut per tradingview alert or just one market/limit buy per orderset. The ATS Trexen Bot is a very smart bot than can handle multiple orders on one tradingview alert in this section you can read how to create a multiple orderset and how it exactly works.
 
 **Please read this section it's very important to prevent losses**
 
