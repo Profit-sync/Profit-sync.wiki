@@ -6,7 +6,7 @@
 
 * [Install ATS Trexen](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
-**How to create**
+**How to configure**
 
 * [binance API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys)
 
