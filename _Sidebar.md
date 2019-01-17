@@ -8,7 +8,8 @@
 
 **How to configure**
 
-* [binance API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys)
+* [Config.tct
+* [Binance API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys)
 
 **Use the ATS Trexen**
 
