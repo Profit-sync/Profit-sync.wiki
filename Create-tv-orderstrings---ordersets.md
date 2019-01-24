@@ -65,14 +65,16 @@ Example: When your tradingview buy alert/shortcut is triggered it will market bu
  
 * Order 4: `limit sell` with 33% of your balance 2% above the current price
 
-* Order 5: `stop-loss` sell with 100% of your balance 2.5 below the current price/alert
+* Order 5: `stop-loss` sell with 100% of your balance 2.5 below the current price/alert if your limit order didn't fill
 
-Save it under a shortcut and copy and paste that shortcut into you tradingview alert when your alert goes off it will execute all these order at once.
+Save it under a multiple orderset and copy and paste that orderset into you tradingview alert when your alert triggers it will execute all these order at once.
 
-When your tradingview sell alert/shortcut get triggered it will cancel your `stop loss` and not filled `limit sell` orders
-it will instantly market sell 34% of your position and it will place 2 limit sells 1% and 2% above the current price if it doesn't get filled and the price drops 2.5 procent from price at your tradingview alert it will `stop-loss` sell in profit.
+Example: When your tradingview sell alert trigger it will cancel your `stop loss` and unfilled `limit buy` orders
+it will instantly market sell 34% of your position and it will place 2 limit sells 1% and 2% above the current price if it doesn't get filled and the price drops 2.5 procent from current price at your tradingview alert triggered it will `stop-loss` sell in profit.
 
-We do advise for tradingview scripts to use just a simple market `buy/sell` but with this combined features you can make really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell` If you are not sure about your setting just simple add a stop-loss trigger to the order set at a percentage at your buy alert. Never forget if you do this to always cancel your orders in your orderset before you execute a market/limit sell.
+We do advise for tradingview scripts to use just a simple market `buy/sell` but with the combined ordersets you can create really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell` If you are not sure about your setting simple add a stop-loss to your created order set to prevent losses. Never forget if you do this to always cancel your orders in your orderset before you execute a market/limit sell.
+
+You can always test your orders by creating a limit buy/sell or stop-market buy/sell from your GUI.
 
 
 For questions and support please join our [discord](https://discord.gg/MTtymTN) server or our [telegram](https://t.me/ATSbotscriptsupport) support group
