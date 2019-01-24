@@ -14,3 +14,11 @@
 * [Read me](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Read-Me)
 * [Graphical-User-Interface](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
 * [Creating order shortcuts](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
+
+**ATS TV Scripts Library**
+
+* [Scripts wiki](https://github.com/Altcointradingservices/Script-library/wiki)
+* [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
+
+** ATS Support & Community
+
