@@ -20,5 +20,5 @@
 * [Scripts wiki](https://github.com/Altcointradingservices/Script-library/wiki)
 * [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
 
-** ATS Support & Community **
+**ATS Support & Community**
 
