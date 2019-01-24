@@ -1,4 +1,4 @@
-There are multiple ways to create orderstrings: combined orderstrings in one orderset/shortcut per tradingview alert or just one market/limit buy per orderset. The ATS Trexen Bot is a very smart bot than can handle multiple orders on one tradingview alert in this section you can read how to create a multiple orderset and how it exactly works.
+There are multiple ways to create orderstrings: combined orderstrings in one orderset/shortcut per tradingview alert or just one market/limit buy per orderset. The ATS Trexen Bot is a very smart bot than can handle multiple orders on one tradingview alert in this section you can read how to create a multiple and single orderset.
 
 **Please read this section it's very important to prevent losses**
 
@@ -6,30 +6,34 @@ There are multiple ways to create orderstrings: combined orderstrings in one ord
 
 Create a single order:
 
-1. Choose your ticker(pair) 
-   Choose market `limit-stop` market or `cancel` order.
+1. Choose market to select your ticker(pair) 
+   Choose type to select your ordertype (market/limit/stop-market/cancel)
 
-2. If you choose for a `limit buy/sell` order or `stop-limit` market order you enter the % below the current price.
-   Example: You like to create your `stop-loss` order 5% below current price enter 5% there.
+2. If you choose for a `limit buy/sell` order or `stop-limit` market order you enter the % below or above the current 
+   price.
+   Example: You like to create your `stop-loss` or `limit buy/sell` order 5% below current price enter 5% there.
 
 3. Max. position % of balance: This is the max % you allow the bot to trade with
-   Example: You have 1 btc and you only want to trade .1 btc of your balance with the bot than you set this to 10%
+   Example: You have 1 btc and you only want to trade .1 btc of your balance with the bot set this to 10%
 
-   Position order size % of the max position: This is the % of your allowed balance you trade with per trade.
+   Position order size % of the max position: This is the % of your selected max. position % of balance you trade with per 
+   trade/pair.
    Example: You have set your max posistion of balance to 10% that is .1 btc. You like to trade 0.002 so you set this to 
    5% and your bot will trade 0.002 per trade please note that if your balance grow it will be more.
 
-4. You created a single orderstring copy and past this into your tradingview alert. 
+4. You created a single orderstring copy and past this into your tradingview alert or you save it as an orderset/shortcut
+   example: BUY_BTCUSDT 
 
-5. The ATS Trexen bot has the feature combine orders and to create shortcuts
-
+5. The ATS Trexen bot has the feature to create multiple ordersets. Now you can do a market and limit buy/sell combined 
+   and place your market-stop right after you bought.
+ 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534342729627336716/unknown.png)
 
    After you created your first orderstring press `add new order` Now you see your order string in the orderset menu 
-   rename the shortcut and press `save`
+   rename the orderset and press `save`
   
 
-**Example of a multiple BUY ordersting with a shortcut**
+**Example of a multiple BUY ordersting with a multiple orderset**
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534345259073798167/unknown.png)
 
@@ -43,11 +47,13 @@ Create a single order:
 
 * Order 5: `Stop-loss` order with 100 % of your balance below 7% of the current price/alert
 
-Save it under a shortcut and copy and paste that shortcut into you tradingview alert when your alert goes off it will execute all these order at once.
+Save it under your orderset/shortcut and copy and paste that orderset/shortcut into you tradingview alert when your alert triggers it will execute all these orders.
 
-When your tradingview buy alert/shortcut get triggered it will market buy 1% of your balance and it will create 3 limit buys some will get filled some not and it will create a stop loss 7% below the price when the alert get triggered. 
+Example: When your tradingview buy alert/shortcut is triggered it will market buy 1% of your balance and it will create 3 limit buys some will get filled and some will not it will create a stop loss 7% of all your filled orders below the price when the alert get triggered. 
 
-**Example of a multiple SELL ordersting with a shortcut**
+**Important** Please note that you always choose 100% for your sell or stop-market to prevent holding a bag you didn't want. 
+
+**Example of a multiple SELL ordersting with a multiple orderset**
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534346479368929311/unknown.png)
 
