@@ -2,9 +2,9 @@
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534324701078487041/unknown.png)
 
-1. Download the .zip file at our [website](https://altcointradingservices.com/downloads/)
+1. Download the .zip file at our from the link in your email after your payment or trial request.
 
-2. Unzip the bot files into a map on your desktop call it ATS Trexen
+2. Unzip the bot files into a map on your desktop name it ATS Trexen
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534325040712384523/unknown.png)
 
@@ -29,6 +29,6 @@
 6. Safe your config.txt file
 
               
-Your ATS Trexen bot is installed one more step to go and your bot is ready to run 
+Your ATS Trexen bot is installed one more step to go and your bot is ready. 
 Go to the addon installation to connect your tradingview addon with your bot
    
