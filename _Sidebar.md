@@ -11,7 +11,6 @@
 
 **Use the ATS Trexen**
 
-* [Read me](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Read-Me)
 * [Graphical-User-Interface](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
 * [Creating order shortcuts](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
 
