@@ -35,4 +35,4 @@ Go to the addon installation to connect your tradingview addon with your bot
 
 **Please note:**
 
-We are always buys with fixes and upgrades and adding new content/features it's important to join our [discord server](https://discord.gg/77nd7m4) And keep an eye on the #annouchements and #ats-trexen-changelog sections. In there we will inform you to install the latest build so you don't miss out on all new features. 
+**We are always buys with fixes and upgrades and adding new content/features it's important to join our [discord server](https://discord.gg/77nd7m4) And keep an eye on the #annouchements and #ats-trexen-changelog sections. In there we will inform you to install the latest build so you don't miss out on all new features. **
