@@ -2,6 +2,8 @@ Welcome on the ATS Trexen Bot wiki page.
 
 In our wiki you will find all getting started info to setup your bot correctly and to use the GUI interface to control your bot. We are just launching and we will always inprove our services and features of the bot. THis means that if you become a customer today you need to keep an eye on our discord channel. In here you will find changelogs if we change something or add a new feature you have to download the newer version and replace it with your old bot.
 
+For more information ordering or requesting your trial please visit [our website](https://altcointradingservices.com/)
+
 **Important:**
 
 There are some things you need to know before you start using the ATS Trexen bot you can find here a guide through all the pages
