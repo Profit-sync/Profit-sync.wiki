@@ -25,7 +25,7 @@ There are some things you need to know before you start using the ATS Trexen bot
     How to use the [BitMEX GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/BitMEX-GUI)
 
 6.  Go over to the [script wiki](https://github.com/Altcointradingservices/Script-library/wiki) for settings and how to 
-    set alerts on your scripts.
+    create alerts on your scripts and all info you need to get started with the ATS Script Library.
 
 **ATS Trexen Bot rules:**
 
