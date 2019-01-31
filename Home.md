@@ -6,9 +6,9 @@ In our wiki you will find all getting started info to setup your bot correctly a
 
 There are some things you need to know before you start using the ATS Trexen bot you can find here a guide through all the pages.
 
-1.  how to create your binance api [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys). 
+1.  how to create your [Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys). 
 
-    How to create your BitMEX api here **Important You only enable order permission not order cancel**
+    How to create your [BitMEX api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) here **'Important: You only enable order permission not order cancel'**
 
 2.  How to install your trexen bot and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
