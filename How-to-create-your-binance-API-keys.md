@@ -1,4 +1,4 @@
-**How to create API:**
+**How to create your binance API:**
 
 1. Please log in your Binance account with a secure network environment. https://www.binance.com/
 
