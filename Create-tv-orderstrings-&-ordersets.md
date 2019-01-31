@@ -69,12 +69,24 @@ Example: When your tradingview buy alert/shortcut is triggered it will market bu
 
 Save it under a multiple orderset and copy and paste that orderset into you tradingview alert when your alert triggers it will execute all these order at once.
 
-Example: When your tradingview sell alert trigger it will cancel your `stop loss` and unfilled `limit buy` orders
+**Example:** When your tradingview sell alert trigger it will cancel your `stop loss` and unfilled `limit buy` orders
 it will instantly market sell 34% of your position and it will place 2 limit sells 1% and 2% above the current price if it doesn't get filled and the price drops 2.5 procent from current price at your tradingview alert triggered it will `stop-loss` sell in profit.
 
-We do advise for tradingview scripts to use just a simple market `buy/sell` but with the combined ordersets you can create really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell` If you are not sure about your setting simple add a stop-loss to your created order set to prevent losses. Never forget if you do this to always cancel your orders in your orderset before you execute a market/limit sell.
+**Binance trailing stops:**
 
-You can always test your orders by creating a limit buy/sell or stop-market buy/sell from your GUI.
+![](https://cdn.discordapp.com/attachments/527800527975612416/540669148284321792/unknown.png)
+
+If you create your ordersets for binance this option is a must to add to your trading strategy. If you create a limit/market buy please a trailing stop behind it. It will cancel your stop loss and place it higher as the coin moves up you can set the % 1-3% is the best to do. 
+
+**Example:** You have bought your coin at 100 satoshi and it moves up to 110 that is a 10% gain if you have set your trailing stops to 1 % it would cancel and place your new stops every 1 satoshi
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/540671927724015627/unknown.png)
+
+We do advise if you trade on Binance with tradingview scripts/alerts to use just a simple market `buy/sell`  but with the combined ordersets you can create really nice strategies and you have many more options than just `market buy/sell` or `limit buy/sell` If you are not sure about your setting simple add a stop-loss or trailing stop-loss to your created order set to prevent losses. Never forget if you do this to always cancel your orders in your orderset before you execute a market/limit sell.
+
+For bitmex we advice to create a save way to trade with stops, take profits and not to use market to often they cost a lot of fee. Lmit's would be the best to use with leverage trading and it's the cheapest way to save on fees.
+
+**You can always test your orders by creating a limit buy/sell or stop-market buy/sell below or above the price from your GUI.**
 
 
 For questions and support please join our [discord](https://discord.gg/MTtymTN) server or our [telegram](https://t.me/ATSbotscriptsupport) support group
