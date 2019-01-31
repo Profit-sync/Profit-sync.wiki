@@ -26,7 +26,7 @@
               
               * API Secret
 
-6. Safe your config.txt file
+6. Save your config.txt file
 
               
 Your ATS Trexen bot is installed one more step to go and your bot is ready. 
