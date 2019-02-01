@@ -18,6 +18,6 @@ The next steps to configure your extention and connect it to your own ATS Trexen
 
 3. Stop ATS Extention and start the extention
 
-4. Refresh your browser
+4. Refresh the tradingview page on your browser
 
 If you walked through these steps and your extention tells you it's connected you are ready to receive your first signals,
