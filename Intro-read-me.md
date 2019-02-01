@@ -16,7 +16,7 @@ There are some things you need to know before you start using the ATS Trexen bot
 
 2.  How to install your trexen bot and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
-3.  How to setup your tradingview addon and connect it to your bot(s) here
+3.  How to setup your tradingview addon and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
 
 4.  How to configure your config.TEXT
 
