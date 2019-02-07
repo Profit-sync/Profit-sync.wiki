@@ -8,32 +8,27 @@ For more information, ordering or requesting your trial please visit [our websit
 
 There are some things you need to know before you start using Trexen:
 
-1.  How to create your [Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
+1.  [How to create your Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
 
-    How to create your [BitMEX api](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
+    [How to create your BitMEX api](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
     **Important: You need to set order permissions to "Order," not "Order Cancel"**
 
-2.  How to install Trexen [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
+2.  [How to install Trexen here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
-3.  How to setup your TradingView extension and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
+3.  [How to setup your TradingView extension and connect it to your bot(s)](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
 
-4.  How to configure your config.txt
+4.  [How to configure your config.txt](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Config.txt)
 
-5.  How to use the [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
+5.  [How to use the Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
 
-    How to use the [BitMEX GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/BitMEX-GUI)
+    [How to use the BitMEX GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/BitMEX-GUI)
 
-6.  Go over to the [script wiki](https://github.com/Altcointradingservices/Script-library/wiki) for settings and how to 
-    create alerts on your scripts and all info you need to get started with the ATS Script Library.
+6.  Finally, head over to the [script wiki](https://github.com/Altcointradingservices/Script-library/wiki) for settings, how to create alerts on your scripts, and all the info you need to get started with the ATS Script Library.
 
 **Additional Information:**
 
-1.  When you start trading a new pair the bot will auto update this in your config.text The first trade of a new pair 
-      will be a little slower because it is not pre-defined you can solve this to do this manually into the config.text 
-      before you start trading a new pair
-
-2. For trading BitMEX and Binance at the same time you have to install the bot 2 times and use the same bot license in both. You can only use the licenses twice one for BitMEX and one for Binance **Please note that if you fill in your license for a 3th bot your license will be revoked!**
+2. For trading BitMEX and Binance at the same time you can simply copy the folder with the same bot license in both, and configuring one of the folders to run on the other exchange.
 
 DISCLAIMER: The information provided in this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of legal advice. You should not treat any of the wiki's content as such. ATS, and any affiliated entities do not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisor before making any investment decision. Altcoin Trading Services, its affiliates, and its subsidiaries will not be held responsible for the investment decisions you make based on the information published on this wiki.
 
