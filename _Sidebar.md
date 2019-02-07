@@ -20,7 +20,7 @@
 
 **ATS TV Script Library**
 
-* [Scripts wiki](https://github.com/Altcointradingservices/Script-library/wiki)
+* [Intro ATS Scripts](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/_new)
 * [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
 
 **ATS Support & Community**
