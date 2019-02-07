@@ -13,7 +13,7 @@
 * [Binance API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys)
 * [BitMEX API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys)
 
-**Use the ATS Trexen**
+**Using Trexen**
 
 * [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
 * [Creating order shortcuts](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
