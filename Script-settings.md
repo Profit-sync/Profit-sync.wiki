@@ -31,7 +31,7 @@ The manual scripts that are special designer for only **manual traders** which c
 * ATS Auto Trendline
 * ATS Candles 
 
-When you start tweaking the best advice we can give, is to go true them one by one some will change the entry's/exit's some not. You can change some with 0.0000001+ and some can only changed with higher values 1+. Tweak them bit by bit untill you found a good profitability in the back tester but always read the [backtesting section](https://github.com/Altcointradingservices/Script-library/wiki/Backtesting-vs-realtime-testing) before you stick on backtest results! Personally it's better to look to the entry's and exits and test it in real-time.
+When you start tweaking the best advice we can give, is to go true them one by one some will change the entry's/exit's some not. You can change some with 0.0000001+ and some can only changed with higher values 1+. Tweak them bit by bit untill you found a good profitability in the back tester please read down below some more about backtesting vs real- time testing before you stick on backtest results! Personally it's better to look to the entry's and exits and test it in real-time.
 
 **Strategy Settings (Basic):**
 
@@ -64,3 +64,55 @@ Sometimes you can't see the aggressive buy/sell immediately please change them t
 If you only use `aggressive buy/sell` with `trailing start/end` or 3-step `take-profit` and `stop-loss` untick/disable the `barclose buy/sell`
 
 For support or help with setting up the scripts please join our [discord](https://discord.gg/pyQZ8WZ)
+
+
+It is very important to know the difference between back-testing and real-time testing.  The results are very different, and even with a low back-testing profitability, you can still generate healthy profits. 
+
+In all our scripts, you can choose to buy and sell on the `aggressive buy/sell`, and `buy/sell entry`. This will give you much better entry's and exits, and these options will always implement instants buys and sells.  When the buy/sell candle goes up and down many times, it can cause multiple buys and sells.  These are not repaints, and it's perfectly normal.  When you use this strategy for your entries and exits, you have to keep this in mind.  It will not happen often, but it will happen, and we always recommend that you use a timeframe of at least 30 minutes for `aggressive buy/sell` and `buy/sell entry` for instant buy/sell's.
+
+**Choose your trading style buy/sell combo long/short, buylong only, sellshort only, long trailing stop, short trailing stop** 
+
+![](https://cdn.discordapp.com/attachments/524503549686710282/543202730139713546/unknown.png)
+
+*  If you use our scripts for buylongs, and you want to calculate the `take-profit` and `stop-loss` on your long, choose 'long only'
+
+*  If you use our scripts for sellshorts, and you want to calculate the `take-profit` and `stop-loss` in reverse on your short, choose 'short only'
+
+*  If you choose combo long/short it will not calculate the `take-profit` and `stop-loss`, and you will not see them on the charts but it will calculate both short and long.
+
+* If you're using trailing scripts, and you want the back-tester to calculate the trailing stops only, choose 'trailing 
+  stop short or long or combo'.  You can also calculate the `take-profit` and `stop-loss` in this strategy, but it is not advised to use `take- profit` with trailing at once.  You can use the 3 step `stop-loss` to dollar-cost-average down your entry price. This is a good strategy for buying in, and then selling using `trailing stop short/long`.
+
+![](https://media.discordapp.net/attachments/524154001562796033/524160114198839298/unknown.png)
+
+**It is very important to read this section**
+
+
+**Back-testing VS real-time testing:**
+
+* Back-testing is a great option to see if your strategy and settings are profitable, but there are some loops. Back-testing doesn't always provide you with the most accurate information. 
+
+* The back-tester always calculates from the `barclose buy` to the `barclose sell`, and if you choose long or short, it will also calculate the `take-profit` and `stop-loss`.  So when you use `aggressive buy/sell` `buy/sell entry`, the back-tester will not calculate it and the real time results are typically higher(0.5-4+%).Advised to only use aggressive once per bar with good settings on the ATS Trexen 
+
+* The best way to test `aggressive buy/sell` and `entry buy/sell` is to walk through the chart.  You can always see if the trades are in profit, even with a 30-50% back-testing success rate, your strategy can be a big winner in real time testing!  Sometimes the buys and sells have a difference of 0.5-4+% per buy and sell.  That is a huge difference  and this makes your 30 - 50% profitability a profitable strategy.
+
+
+**Backtesting vs real-time testing**
+
+This is a good example of using `aggressive buy/sell` with your alert to once per bar.  The back-tester will show you a trade of loss of -1.38% calculated on the `barclose buy/sell`.
+
+Real-time testing gave you profits.  Bought at 1395 sat, sold at 1572 sat, with the `trailing end` sell.  And if you used `aggressive sell`, you sold at 1518 sat.
+
+That is a profit of 12.61% or 8.81%(respectively)! 
+
+This is why back-testing is not always reliable.
+
+For backtesting you need to configure the next steps in your chart.
+
+![](https://cdn.discordapp.com/attachments/524503549686710282/525996054903259136/unknown.png)
+
+1. Go to `properties`.
+
+2. Set the `ordersize` to 100 `% of equilty`
+
+3. Set the `commission` to 0.075% if you use BNB for other exchanges you use 0.1%
