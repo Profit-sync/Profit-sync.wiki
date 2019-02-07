@@ -15,7 +15,9 @@
 
 **Using Trexen**
 
+* [BitMEX GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
 * [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
+* [Trailing stops](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Trailing-stops)
 * [Creating order shortcuts](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
 
 **ATS TV Script Library**
