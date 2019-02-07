@@ -41,9 +41,11 @@ In the first section (show/hide indicator settings) You can tell the script what
 
 In the 'step settings' section, you can play with the values of the step length, discplacement, MA source, etc.  All of these settings will influence where the buy and sell signals will take place on your chart.  The source can be used on all sources.  Of course, you get better results with some than the others.  You can play with all the settings.  **Only turn on your chart with your bot when you are satisfied with the results!**  If you have found  your settings to be suitable, you can go on to the next steps of creating your settings.
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/526036255025397782/unknown.png)
+![](https://cdn.discordapp.com/attachments/524503549686710282/543204376995430411/unknown.png)
 
-In the second section, you set your [3-step take profit and stop-loss](https://github.com/Altcointradingservices/Script-library/wiki/3-step-Take-Profit-and-Stop-Loss) or/and your [trailing system ](https://github.com/Altcointradingservices/Script-library/wiki/Trailing-stoploss)for explanation and settings please click on those sections
+In the second section, you set your `stop-loss` and `take-profit` percentages% and source default is good for these strategy you are free to play around with it to see if you can gain some more with your own created strategy
+
+In the last section create your settings for your `short/long trailing stop` you can trail untill your sell signal or trail beyond that. If you want to catch the higher highs set the `trailing source` to high. start your trigger a percentage after the buy with once per bar close (confirmed buy) and set your max drawdown from the higher higher usually we advice to not set it to low if you do that please use also once per bar close to avoid that your coin is sold to early one little wick down the trailing line with once per bar in your alerts can cause a trigger on your alert
 
 
 **For backtesting you need to configure the next steps in your chart.**
@@ -56,19 +58,17 @@ In the second section, you set your [3-step take profit and stop-loss](https://g
 
 3. Set the `commission` to 0.075% if you use BNB for other exchanges you use 0.1%
 
-You can change all colors of the `aggressive buy/sell` `trailing start/end` `bar close buy/sell` `buy/sell entry`
+You can change all colors of the `aggressive buy/sell` `trailing start/stop` `combi short/long` `buy/sell entry`
 Sometimes you can't see the aggressive buy/sell immediately please change them to the different colors.
 
 ![](https://cdn.discordapp.com/attachments/524503549686710282/526037511223377931/unknown.png)
 
-If you only use `aggressive buy/sell` with `trailing start/end` or 3-step `take-profit` and `stop-loss` untick/disable the `barclose buy/sell`
-
-For support or help with setting up the scripts please join our [discord](https://discord.gg/pyQZ8WZ)
+For support or help with setting up your scripts please join our support chat in [discord](https://discord.gg/pyQZ8WZ)
 
 
 It is very important to know the difference between back-testing and real-time testing.  The results are very different, and even with a low back-testing profitability, you can still generate healthy profits. 
 
-In all our scripts, you can choose to buy and sell on the `aggressive buy/sell`, and `buy/sell entry`. This will give you much better entry's and exits, and these options will always implement instants buys and sells.  When the buy/sell candle goes up and down many times, it can cause multiple buys and sells.  These are not repaints, and it's perfectly normal.  When you use this strategy for your entries and exits, you have to keep this in mind.  It will not happen often, but it will happen, and we always recommend that you use a timeframe of at least 30 minutes for `aggressive buy/sell` and `buy/sell entry` for instant buy/sell's.
+In all our scripts, you can choose to buy and sell on the `aggressive buy/sell` in combination with ATS Trexen on once per bar with the right settings or you choose for once per bar close in your alerts to avoid this. Once per bar will give you much better entry's and exits, and these options will always implement instants buys and sells.  When the buy/sell candle goes up and down many times, it can cause multiple buys and sells if you use a different bot than the ATS Trexen.  These are not repaints, and it's perfectly normal.  When you use this strategy for your entries and exits, you have to keep this in mind.  It will not happen on each trade, but it will happen, and we always recommend that you use a timeframe of at least 30 minutes for `aggressive buy/sell` for instant entry's and exits on once per bar on your alerts 
 
 **Choose your trading style buy/sell combo long/short, buylong only, sellshort only, long trailing stop, short trailing stop** 
 
