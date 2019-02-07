@@ -24,5 +24,5 @@
 * [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
 * [How to open the ATS Scripts](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/How-to-open-the-ATS-Scripts)
 * [Renko settings & alerts](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Renko-settings-and-alerts)
-
+* [Candles & Timeframes](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Candles-&-timeframes)
 
