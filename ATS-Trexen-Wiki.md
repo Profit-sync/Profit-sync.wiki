@@ -1,4 +1,4 @@
-Welcome on the ATS Trexen Bot wiki page.
+Welcome to the Trexen wiki page.
 
 In our wiki you will find all getting started info to setup your bot correctly and to use the GUI interface to control your bot. We are just launching and we will always inprove our services and features of the bot. THis means that if you become a customer today you need to keep an eye on our discord channel. In here you will find changelogs if we change something or add a new feature you have to download the newer version and replace it with your previous build.
 
@@ -6,19 +6,19 @@ For more information, ordering or requesting your trial please visit [our websit
 
 **Important:**
 
-There are some things you need to know before you start using the ATS Trexen bot you can find here a guide through all the pages
+There are some things you need to know before you start using Trexen:
 
-1.  how to create your [Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
+1.  How to create your [Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
 
     How to create your [BitMEX api](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
-    **Important: You only enable order permission not order cancel**
+    **Important: You need to set order permissions to "Order," not "Order Cancel"**
 
-2.  How to install your trexen bot and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
+2.  How to install Trexen [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
-3.  How to setup your tradingview addon and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
+3.  How to setup your TradingView extension and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
 
-4.  How to configure your config.TEXT
+4.  How to configure your config.txt
 
 5.  How to use the [binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
 
@@ -27,7 +27,7 @@ There are some things you need to know before you start using the ATS Trexen bot
 6.  Go over to the [script wiki](https://github.com/Altcointradingservices/Script-library/wiki) for settings and how to 
     create alerts on your scripts and all info you need to get started with the ATS Script Library.
 
-**ATS Trexen Bot rules:**
+**Additional Information:**
 
 1.  When you start trading a new pair the bot will auto update this in your config.text The first trade of a new pair 
       will be a little slower because it is not pre-defined you can solve this to do this manually into the config.text 
