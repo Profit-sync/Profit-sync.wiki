@@ -1,6 +1,6 @@
 **ATS Trexen Bot**
 
-* [Intro read me](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki)
+* [Intro read me](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Intro-read-me)
 
 **Installation Guides**
 
