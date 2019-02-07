@@ -18,7 +18,7 @@
 * [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
 * [Creating order shortcuts](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
 
-**ATS TV Scripts Library**
+**ATS TV Script Library**
 
 * [Scripts wiki](https://github.com/Altcointradingservices/Script-library/wiki)
 * [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
