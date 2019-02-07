@@ -97,7 +97,7 @@ In all our scripts, you can choose to buy and sell on the `aggressive buy/sell` 
 * The best way to test `aggressive buy/sell` and `entry buy/sell` is to walk through the chart.  You can always see if the trades are in profit, even with a 30-50% back-testing success rate, your strategy can be a big winner in real time testing!  Sometimes the buys and sells have a difference of 0.5-4+% per buy and sell.  That is a huge difference  and this makes your 30 - 50% profitability a profitable strategy.
 
 
-**Backtesting vs real-time testing**
+
 
 This is a good example of using `aggressive buy/sell` with your alert to once per bar.  The back-tester will show you a trade of loss of -1.38% calculated on the `barclose buy/sell`.
 
