@@ -20,11 +20,5 @@
 * [Trailing stops](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Trailing-stops)
 * [Creating orders(sets)](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
 
-**ATS TV Script Library**
 
-* [Script Guidelines](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Guidelines)
-* [How to open the ATS Scripts](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/How-to-open-the-ATS-Scripts)
-* [Create TV alerts](https://github.com/Altcointradingservices/Script-library/wiki/How-to-create-alerts)
-* [Renko settings & alerts](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Renko-settings-and-alerts)
-* [Candles & Timeframes](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Candles-&-timeframes)
 
