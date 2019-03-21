@@ -15,3 +15,7 @@ Most errors are in place when you forgot or made a mistake in the configuration 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/558209469973004308/unknown.png)
 
 4. You didn't enter your api correctly or your clock is not synced correctly. Please review your binance [api settings](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/How-to-create-your-binance-API-keys) or review the config.txt if you entered your api correctly or download the [timsync tool](http://www.timesynctool.com/) to sync your clock.
+
+5. If you get this error is only common when you start the bitmex GUI. Please to over to your config.txt and change the candle size from 750 to 0 and restart your trexen
+
+![](https://media.discordapp.net/attachments/540825103097659402/541421135636725770/unknown.png?width=798&height=418)
