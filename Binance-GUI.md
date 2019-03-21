@@ -1,6 +1,6 @@
 **Binance graphical user interface**
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/558253093792251945/unknown.png)
+![](https://cdn.discordapp.com/attachments/527800527975612416/558263898269024257/unknown.png)
 
 We have 3 different sections inside of the Trexen GUI 
 
