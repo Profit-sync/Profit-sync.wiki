@@ -20,7 +20,7 @@ There are some things you need to know before you start using the ATS Trexen bot
 
 4.  How to configure your config.txt
 
-5.  How to use the [binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
+5.  How to use the [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
 
     How to use the [BitMEX GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/BitMEX-GUI)
 
