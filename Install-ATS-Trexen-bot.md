@@ -1,6 +1,7 @@
 **Installing the Trexen**
 
 After you paid for your subscription or requested your trial you receive an email from support@altcointradingservices.com
+The installation will take not more than a few minutes if you get an error after restarting please read [common errors](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Common-errors)
 
 1. Open the download link from the email.
 
