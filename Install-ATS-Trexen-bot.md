@@ -11,7 +11,7 @@ The installation will take not more than a few minutes if you get an error after
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/558199760260169728/unknown.png)
 
-3. Run net472.exe to ensure you have Microsoft .NET 4.7.2 installed.
+3. Run net472.exe to ensure you have Microsoft .NET 4.7.2 installed. If you prefer, you can use the official Microsoft download link instead: [https://dotnet.microsoft.com/download/dotnet-framework-runtime/net472](https://dotnet.microsoft.com/download/dotnet-framework-runtime/net472)
 
 4. Open your config.txt and fill in your license api key's and settings [read more](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Config.txt)
 
