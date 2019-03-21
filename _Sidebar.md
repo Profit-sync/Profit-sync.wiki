@@ -4,8 +4,8 @@
 
 **Installation Guides**
 
-* [Install ATS Trexen](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
-* [Install ATS Extention](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
+* [Trexen Installation](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
+* [Chrome Extension Installation](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
 
 **How to configure**
 
