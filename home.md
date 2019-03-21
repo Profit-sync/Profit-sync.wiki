@@ -8,29 +8,27 @@ For more information, ordering or requesting your trial please visit [our websit
 
 There are some things you need to know before you start using the ATS Trexen bot you can find here a guide through all the pages
 
-1.  how to create your [Binance api](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
+1.  How to create your [Binance api keys](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
 
-    How to create your [BitMEX api](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
+    How to create your [BitMEX api keys](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
     **Important: You only enable order permission not order cancel**
 
-2.  How to install your trexen bot and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
+2.  How to install Trexen and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
-3.  How to setup your tradingview addon and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
+3.  How to setup your tradingview extension and connect it to your bot(s) [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
 
-4.  How to configure your config.TEXT
+4.  How to configure your config.txt
 
 5.  How to use the [binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Binance-GUI)
 
     How to use the [BitMEX GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/BitMEX-GUI)
 
 
-**ATS Trexen Bot rules:**
+**Additional Notes:**
 
-1.  When you start trading a new pair the bot will auto update this in your config.text The first trade of a new pair 
-      will be a little slower because it is not pre-defined you can solve this to do this manually into the config.text 
-      before you start trading a new pair
+1.  For Binance, The first trade of a new pair will be a little slower because it is not pre-defined you can solve this to do this manually into the config.text before you start trading a new pair
 
-2. For trading BitMEX and Binance at the same time you have to install the bot 2 times and use the same bot license in both. You can only use the licenses twice one for BitMEX and one for Binance **Please note that if you fill in your license for a 3th instance your license will be revoked!**
+2. For trading BitMEX and Binance at the same time you have to make copies of your bot folder and use the same bot license in both. You can only use the licenses twice one for BitMEX and one for Binance **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
 
 DISCLAIMER: The information provided in this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of legal advice. You should not treat any of the wiki's content as such. ATS, and any affiliated entities do not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisor before making any investment decision. Altcoin Trading Services, its affiliates, and its subsidiaries will not be held responsible for the investment decisions you make based on the information published on this wiki.
