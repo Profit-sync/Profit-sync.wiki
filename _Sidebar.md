@@ -17,8 +17,9 @@
 
 * [BitMEX GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
 * [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
-* [Trailing stops](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Trailing-stops)
-* [Creating orders(sets)](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
 * [Common errors](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Common-errors)
 
+**Trexen orders**
 
+* [Creating orders(sets)](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Create-tv-orderstrings-shortcuts)
+* [Trailing stops](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Trailing-stops)
