@@ -16,7 +16,7 @@
 **Using Trexen**
 
 * [BitMEX GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
-* [Binance GUI](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Graphical-User-Interface)
+* [Binance GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Binance-GUI)
 * [Common errors](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Common-errors)
 
 **Trexen orders**
