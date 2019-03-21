@@ -33,3 +33,9 @@
    Only solution is to delete the API then re-create a new one.)
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/527803318689464321/unknown.png)
+
+Your api key should look exactly the same as picture below:
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/558211114572447744/unknown.png)
+
+
