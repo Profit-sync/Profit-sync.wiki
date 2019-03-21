@@ -11,10 +11,12 @@ The installation will take not more than a few minutes if you get an error after
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/558199760260169728/unknown.png)
 
-3. Open your config.txt and fill in your license api key's and settings [read more](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Config.txt)
+3. Run net472.exe to ensure you have Microsoft .NET 4.7.2 installed.
 
-4. After you configured this you are ready to start up your trexen instance.
+4. Open your config.txt and fill in your license api key's and settings [read more](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Config.txt)
+
+5. After you configured this you are ready to start Trexen.
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/558200165538856962/unknown.png)
 
-If your trexen opens the same as the picture above you have setup your trexen instance correctly and you are ready to create your first orders and alerts.
+If Trexen opens the same as the picture above you have setup Trexen correctly and you are ready to create your first orders and alerts.
