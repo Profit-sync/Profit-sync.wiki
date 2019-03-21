@@ -12,7 +12,7 @@ There are some things you need to know before you start using the ATS Trexen bot
 
     How to create your [BitMEX api keys](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
-    **Important: You only enable order permission not order cancel**
+    **Important: You only enable "Order" permissions, not "Order Cancel"**
 
 2.  How to install Trexen and how to replace a new build [here](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
 
