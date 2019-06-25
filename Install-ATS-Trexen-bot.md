@@ -1,7 +1,7 @@
 **Installing the Trexen**
 
-After you paid for your subscription or requested your trial you receive an email from support@altcointradingservices.com
-The installation will take not more than a few minutes if you get an error after restarting please read [common errors](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Common-errors)
+After you paid for your subscription or requested your trial you receive an email from subscriptions@profit-sync.com
+The installation will take not more than a few minutes if you get an error after restarting please read [common errors](https://github.com/Profit-sync/Profit-sync/wiki/Common-errors)
 
 1. Open the download link from the email.
 
@@ -13,7 +13,7 @@ The installation will take not more than a few minutes if you get an error after
 
 3. Run net472.exe to ensure you have Microsoft .NET 4.7.2 installed. If you prefer, you can use the official Microsoft download link instead: [https://dotnet.microsoft.com/download/dotnet-framework-runtime/net472](https://dotnet.microsoft.com/download/dotnet-framework-runtime/net472)
 
-4. Open your config.txt and fill in your license api key's and settings [read more](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Config.txt)
+4. Open your config.txt and fill in your license api key's and settings [read more](https://github.com/Altcointradingservices/profit-sync/wiki/Config.txt)
 
 5. After you configured this you are ready to start Trexen.
 
