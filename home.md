@@ -8,7 +8,7 @@ For more information, ordering or requesting your trial please visit [our websit
 
 There are some things you need to know before you start using your Trexen, you can find here a guide through all the pages
 
-1.  How to create your [Binance api keys](https://github.com/profit-sync/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
+1.  How to create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
     How to create your [BitMEX api keys](github.com/profit-sync/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
