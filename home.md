@@ -10,7 +10,7 @@ There are some things you need to know before you start using your Trexen, you c
 
 1.  How to create your [Binance api keys](https://github.com/profit-sync/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
 
-    How to create your [BitMEX api keys](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
+    How to create your [BitMEX api keys](github.com/profit-sync/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
     **Important: You only enable "Order" permissions, not "Order Cancel"**
 
