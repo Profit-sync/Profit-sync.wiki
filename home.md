@@ -1,14 +1,14 @@
-Welcome on the ATS Trexen Bot wiki page.
+Welcome on the Profit-sync wiki page.
 
-In our wiki you will find all getting started info to setup your bot correctly and to use the GUI interface to control your bot. We are just launching and we will always inprove our services and features of the bot. THis means that if you become a customer today you need to keep an eye on our discord channel. In here you will find changelogs if we change something or add a new feature you have to download the newer version and replace it with your previous build.
+In our wiki you will find all getting started info to setup your trexen correctly and to use the GUI interface to control your trexen. We are just launching and we will always inprove our services and features of our software. This means that if you become a customer today you need to keep an eye on our website or discord channel. Here you will find changelogs if we change something or add a new feature you have to download the newer version and replace it with your previous build.
 
-For more information, ordering or requesting your trial please visit [our website](https://altcointradingservices.com/)
+For more information, ordering or requesting your trial please visit [our website](https://profit-sync.com/)
 
 **Important:**
 
-There are some things you need to know before you start using the ATS Trexen bot you can find here a guide through all the pages
+There are some things you need to know before you start using your Trexen, you can find here a guide through all the pages
 
-1.  How to create your [Binance api keys](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
+1.  How to create your [Binance api keys](https://github.com/profit-sync/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys).
 
     How to create your [BitMEX api keys](github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys) 
 
