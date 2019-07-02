@@ -1,4 +1,4 @@
-**Installing the Trexen**
+**Installing Trexen**
 
 After you paid for your subscription or requested your trial you receive an email from subscriptions@profit-sync.com
 The installation will take not more than a few minutes if you get an error after restarting please read [common errors](https://github.com/Profit-sync/Profit-sync/wiki/Common-errors)
