@@ -11,7 +11,7 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
     **Important: Only enable "Order" permissions, not "Order Cancel"**
 
-2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-Trexen-bot)
+2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/ATS-Trexen-Installation)
 
 3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-tv-extention)
 
