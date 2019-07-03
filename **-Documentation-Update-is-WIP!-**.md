@@ -7,13 +7,11 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
 1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
-    Create your [BitMEX api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys) 
-
-    **Important: Only enable "Order" permissions, not "Order Cancel"**
+    Create your [BitMEX api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys) **Important: Only enable "Order" permissions, not "Order Cancel"**
 
 2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/ATS-Trexen-Installation)
 
-3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-tv-extention)
+3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-Chrome-Extension-(for-TV-alerts))
 
 4.  How to configure your [config.txt](https://github.com/Profit-sync/Profit-sync/wiki/Config.txt) 
 
