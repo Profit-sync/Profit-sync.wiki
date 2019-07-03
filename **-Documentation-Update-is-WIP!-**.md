@@ -5,18 +5,17 @@ In our wiki you will find all getting started info to setup your trexen correctl
 For more information, ordering or requesting your trial please visit [our website](https://profit-sync.com/)
 
 **Important:**
+Please read the manual thoroughly if you are having problems. If you still have issues, contact @JordyProfitsync
 
-There are some things you need to know before you start using your Trexen, you can find here a guide through all the pages
+1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
-1.  How to create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
+    Create your [BitMEX api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys) 
 
-    How to create your [BitMEX api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys) 
+    **Important: Only enable "Order" permissions, not "Order Cancel"**
 
-    **Important: You only enable "Order" permissions, not "Order Cancel"**
+2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-Trexen-bot)
 
-2.  How to install Trexen and how to replace a new build [here](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-Trexen-bot)
-
-3.  How to setup your tradingview extension and connect it to your bot(s) [here](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-tv-extention)
+3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Install-ATS-tv-extention)
 
 4.  How to configure your [config.txt](https://github.com/Profit-sync/Profit-sync/wiki/Config.txt) 
 
@@ -29,6 +28,6 @@ There are some things you need to know before you start using your Trexen, you c
 
 1.  For Binance, The first trade of a new pair will be a little slower because it is not pre-defined you can solve this to do this manually into the config.text before you start trading a new pair
 
-2. For trading BitMEX and Binance at the same time you have to make copies of your trexen folder and use the same bot license in both. You can only use the licenses twice bitmex/binance binance/binance BitMEX/BitMEX **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
+2. For trading BitMEX and Binance at the same time you have to make copies of your Trexen folder and use the same bot license in both. You can only use the licenses twice bitmex/binance binance/binance BitMEX/BitMEX **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
 
 DISCLAIMER: The information provided in this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of legal advice. You should not treat any of the wiki's content as such. Profit-Sync, and any affiliated entities do not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisor before making any investment decision. Profit-Sync, its affiliates, and its subsidiaries will not be held responsible for the investment decisions you make based on the information published on this wiki.
