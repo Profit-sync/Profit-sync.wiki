@@ -1,11 +1,9 @@
 Welcome on the Profit-sync wiki page.
 
-In our wiki you will find all getting started info to setup your trexen correctly and to use the GUI interface to control your trexen. We are just launching and we will always inprove our services and features of our software. This means that if you become a customer today you need to keep an eye on our website or discord channel. Here you will find changelogs if we change something or add a new feature you have to download the newer version and replace it with your previous build.
-
 For more information, ordering or requesting your trial please visit [our website](https://profit-sync.com/)
 
 **Important:**
-Please read the manual thoroughly if you are having problems. If you still have issues, contact @JordyProfitsync
+Please read the manual thoroughly if you are having problems. Also ensure you are up to date with the latest build from our Discord or Telegram. If you still have problems after taking those steps, contact @JordyProfitsync.
 
 1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
@@ -22,7 +20,6 @@ Please read the manual thoroughly if you are having problems. If you still have 
 5.  How to use the [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI)
 
     How to use the [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI)
-
 
 **Additional Notes:**
 
