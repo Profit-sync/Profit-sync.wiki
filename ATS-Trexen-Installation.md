@@ -4,7 +4,7 @@
 
 1. Download the .zip file at our from the link in your email after your payment or trial request.
 
-2. Unzip the files into the desired directory
+2. Unzip the files into the desired directory **Important always place the files into one order**
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/534325040712384523/unknown.png)
 
