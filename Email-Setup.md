@@ -1,0 +1,11 @@
+Sometimes, you want to have an extra layer of security and allow email alerts. This way you can have another method of controlling your bot in case you want to quickly exit a trade remotely, for example.
+
+It is recommended to use POP email for stability, but if you wish to read only in specific folders, you must use IMAP.
+
+Before filling out your email info in the Trexen configuration, you must setup your email first. Instructions below are for Gmail, but other email providers should have similar instructions readily available.
+
+POP:
+https://support.google.com/mail/answer/7104828
+
+IMAP:
+https://support.google.com/mail/answer/7126229
