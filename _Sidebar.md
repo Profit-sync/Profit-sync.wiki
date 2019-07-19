@@ -5,7 +5,8 @@
 **Installation Guides**
 
 * [Trexen Installation](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-Trexen-bot)
-* [Chrome Extension Installation](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Install-ATS-tv-extention)
+* [Chrome Extension Installation](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-Chrome-Extension-(for-TV-alerts))
+* [(Optional) Email Setup](https://github.com/Profit-sync/Profit-sync/wiki/Email-Setup)
 
 **How to configure**
 
