@@ -1,6 +1,6 @@
 **Contents**
 
-* [Home](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki)
+* [Overview](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki)
 
 **Installation Guides**
 
