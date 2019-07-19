@@ -1,4 +1,4 @@
-**ATS Trexen Bot**
+**Contents**
 
 * [Home](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki)
 
