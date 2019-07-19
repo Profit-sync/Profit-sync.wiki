@@ -9,3 +9,5 @@ https://support.google.com/mail/answer/7104828
 
 IMAP:
 https://support.google.com/mail/answer/7126229
+
+Once you have setup your Gmail, copy the appropriate server and port from the links above into your configuration settings, or from the instructions of your own email provider.
