@@ -1,6 +1,6 @@
 **How to create your BitMEX api:**
 
-1. Please login to your BitMEX account on with a secure network environment. 
+1. Please login to your BitMEX account with a secure network environment. 
    www.bitmex.com
 
 ![](https://media.discordapp.net/attachments/527800527975612416/540494017004175364/unknown.png)
