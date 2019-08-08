@@ -19,7 +19,7 @@ Your folder looks like this after unpacking all files correct.
 
 [Binance api](https://support.binance.com/hc/en-us/articles/360002502072-How-to-create-API)
 
-[BitMEX](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys)
+[BitMEX api](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys)
 
 4. Open trexen.exe after you unpacked all files.
 
