@@ -1,6 +1,6 @@
-**Installation guide ATS Trexen Bot**
+**Installation guide Trexen**
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/534324701078487041/unknown.png)
+![](https://cdn.discordapp.com/attachments/527800527975612416/608979575728373770/unknown.png)
 
 1. Download the .zip file at our from the link in your email after your payment or trial request.
 
