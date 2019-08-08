@@ -38,10 +38,14 @@ There are some more options to enable/disable:
 -Pre-order confirmation dialog
 -Order complete notification
 
-7. To integrate your TradingView alerts, install the Chrome extension or setup your email alerts: 
+5. Save all your settings and your trexen will restart. Your trexen is not configured and working, you can always change settings by going into the right top to the settings icon
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/608985455890923570/unknown.png)
+
+6. To integrate your TradingView alerts, install the Chrome extension or setup your email alerts: 
 https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb
 
-8. Configure your TradingView extension with your license key, received in your email along with your Trexen download. _Note that the license key for the TradingView extension and the license key for Trexen are **NOT** the same!_
+7. Configure your TradingView extension with your license key, received in your email along with your Trexen download. _Note that the license key for the TradingView extension and the license key for Trexen are **NOT** the same!_
    
 **Please note:**
 
