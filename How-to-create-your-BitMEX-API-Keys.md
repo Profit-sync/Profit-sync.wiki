@@ -22,4 +22,4 @@
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/540496860750807075/unknown.png)
 
-5. You have created your BitMEX license go over to the [config.text](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Config.txt) to read where you need to store/save them into your bot.
+5. Copy/paste these API keys into your configuration window
