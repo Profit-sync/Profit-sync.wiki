@@ -22,4 +22,4 @@
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/540496860750807075/unknown.png)
 
-5. Copy/paste these API keys into your configuration window
+5. Copy/paste these API keys into your configuration window. Make sure you select the entire key! (use ctrl + a to select all)
