@@ -11,9 +11,7 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
 3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-Chrome-Extension-(for-TV-alerts))
 
-4.  How to configure your [config.txt](https://github.com/Profit-sync/Profit-sync/wiki/Config.txt) 
-
-5.  How to use the [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI)
+4.  How to use the [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI)
 
     How to use the [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI)
 
