@@ -10,7 +10,7 @@
 
 **How to configure**
 
-* [Config.txt](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Config.txt)
+* [Config](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/Config.txt)
 * [Binance API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-binance-API-keys)
 * [BitMEX API](https://github.com/Altcointradingservices/ATS-Trexen-Bot/wiki/How-to-create-your-BitMEX-API-Keys)
 
