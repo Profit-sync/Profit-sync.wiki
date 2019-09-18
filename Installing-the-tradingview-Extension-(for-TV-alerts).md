@@ -6,9 +6,9 @@ To allow Trexen to receive instant alerts from TradingView, head over to the [ch
 
 *  Press on configuration
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/540683187358007296/unknown.png)
+![](https://cdn.discordapp.com/attachments/527800527975612416/623780919265853440/unknown.png)
 
-1. Fill in your add-on license key you can find your keys in your email after the payment confirmation.
+1. Fill in your extension license key you can find your keys in your email after completing your trail/subscription order.
 
 2. Press save to store your license key in your extension.
 
@@ -16,6 +16,6 @@ To allow Trexen to receive instant alerts from TradingView, head over to the [ch
 
 4. Refresh the TradingView page on your browser
 
-5. Setup your alerts you want Trexen to read with **"Show Popup" enabled**. You can keep the browser in the background now, but make sure the **browser is not minimized**, and the **TradingView tab is always selected.** 
+5. Setup your alerts you want Trexen to read with **"Show Popup" enabled**. You can keep the browser in the background now, but make sure the **TradingView tab is always selected.** 
 
-If you minimize the browser or the TradingView tab is not visible, eventually the page will go to sleep and Trexen will stop receiving alerts!
+If the TradingView tab is not visible, eventually the page will go to sleep and Trexen will stop receiving alerts!
