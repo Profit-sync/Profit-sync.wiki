@@ -42,7 +42,7 @@ There are some more options to enable/disable:
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/608985455890923570/unknown.png)
 
-6. To integrate your TradingView alerts, install the Chrome extension  [Chrome extention](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb) or setup your email alerts:
+6. To integrate your TradingView alerts, install the [Chrome extention](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb) or setup your [email alerts](https://github.com/Profit-sync/Profit-sync/wiki/Email-Setup)
 
 
 7. Configure your TradingView extension with your license key, received in your email along with your Trexen download. _Note that the license key for the TradingView extension and the license key for Trexen are **NOT** the same!_
