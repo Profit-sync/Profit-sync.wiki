@@ -2,6 +2,8 @@ Sometimes, you want to have an extra layer of security and allow email alerts. T
 
 It is recommended to use POP email for stability, but if you wish to read only in specific folders, you must use IMAP.
 
+![](https://cdn.discordapp.com/attachments/527800527975612416/623778369967751168/unknown.png)
+
 Before filling out your email info in the Trexen configuration, you must setup your email first. Instructions below are for Gmail, but other email providers should have similar instructions readily available.
 
 POP:
