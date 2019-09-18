@@ -10,7 +10,7 @@ To allow Trexen to receive instant alerts from TradingView, head over to the [ch
 
 1. Fill in your add-on license key you can find your keys in your email after the payment confirmation.
 
-2. Press save to store your license key in your add-on
+2. Press save to store your license key in your extension.
 
 3. Click Stop Extension, and then Start Extension
 
