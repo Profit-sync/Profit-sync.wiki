@@ -16,4 +16,4 @@ To allow Trexen to receive instant alerts from TradingView, head over to the [ch
 
 4. Refresh the TradingView page on your browser
 
-5. Setup your alerts you want Trexen to read with "Show Popup" enabled. Make sure the browser is not minimized, and the TradingView tab is always selected.
+5. Setup your alerts you want Trexen to read with **"Show Popup" enabled**. You can keep the browser in the background now, but make sure the **browser is not minimized**, and the **TradingView tab is always selected.** If you minimize the browser or the tradingview tab is not selected, eventually the page will go to sleep and Trexen will not receive your TradingView alerts!
