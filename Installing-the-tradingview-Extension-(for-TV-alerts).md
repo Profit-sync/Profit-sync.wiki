@@ -1,8 +1,8 @@
-To allow Trexen to receive instant alerts from TradingView, head over to the [chrome store](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb/related?authuser=1) and add the extension to your chrome browser
+To allow Trexen to receive instant alerts from TradingView, head over to the [chrome store](https://chrome.google.com/webstore/detail/trexen-tradingview-extent/kjihblbcgjdbgcoglakgjjnnhdmhbinb) and add the extension to your chrome browser.
 
 *  Go over to the Profit Sync tv extention at the right top of your browser
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/540682726093881379/unknown.png)
+![](https://cdn.discordapp.com/attachments/527800527975612416/623780670539431936/unknown.png)
 
 *  Press on configuration
 
