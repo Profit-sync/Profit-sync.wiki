@@ -1,4 +1,4 @@
-To allow Trexen to receive instant alerts from TradingView [chrome store](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb/related?authuser=1) and add the extension to your chrome browser
+To allow Trexen to receive instant alerts from TradingView, head over to the [chrome store](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb/related?authuser=1) and add the extension to your chrome browser
 
 *  Go over to the Profit Sync tv extention at the right top of your browser
 
@@ -16,4 +16,4 @@ To allow Trexen to receive instant alerts from TradingView [chrome store](https:
 
 4. Refresh the TradingView page on your browser
 
-5. Setup your alerts you want Trexen to read with "Show Popup" enabled.
+5. Setup your alerts you want Trexen to read with "Show Popup" enabled. Make sure the browser is not minimized, and the TradingView tab is always selected.
