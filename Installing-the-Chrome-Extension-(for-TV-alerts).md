@@ -1,4 +1,4 @@
-For installing your Tradingview extension, please go to the [chrome store](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb/related?authuser=1) and add the extension to your chrome browser
+To allow Trexen to receive instant alerts from TradingView [chrome store](https://chrome.google.com/webstore/detail/ats-tradingview-signals/kjihblbcgjdbgcoglakgjjnnhdmhbinb/related?authuser=1) and add the extension to your chrome browser
 
 *  Go over to the Profit Sync tv extention at the right top of your browser
 
