@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/527800527975612416/608979575728373770/unknown.png)
 
-1. Download your trexen [here](https://profit-sync.com/bfd_download/trexen/) You'll receive your licenses in your email **please also check your spam folder**
+1. Download Trexen [here](https://profit-sync.com/bfd_download/trexen/). You'll receive your licenses in your email **please also check your spam folder**
 
 2. Unzip the files into the desired directory **Important always place the files into one folder on your desktop**
 
@@ -47,4 +47,4 @@ There are some more options to enable/disable:
    
 **Please note:**
 
-**We are always busy with fixes, upgrades, and adding new content/features. It's important to join our [discord server](https://discordapp.com/invite/ZJZPasb) And keep an eye on the #annouchements and #trexen-new-builds sections. In there we will inform you of the latest build releases so you don't miss out on all new features and any potential bugfixes! **
+**We are always busy with fixes, upgrades, and adding new content/features. It's important to join our [discord server](https://discordapp.com/invite/ZJZPasb) And keep an eye on the #annoucements and #trexen-new-builds sections. In there we will inform you of the latest build releases so you don't miss out on all new features and any potential bugfixes! **
