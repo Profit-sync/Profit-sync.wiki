@@ -1,5 +1,3 @@
-**Installation guide Trexen**
-
 ![](https://cdn.discordapp.com/attachments/527800527975612416/608979575728373770/unknown.png)
 
 1. Download your trexen [here](https://profit-sync.com/bfd_download/trexen/) You'll receive your licenses in your email **please also check your spam folder**
