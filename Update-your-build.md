@@ -1,4 +1,4 @@
-We are always busy to optimize our software in order to stay updates, you have to update your trexen. There is a build-in notification system inside of trexen. If we pushed a new update you will receive a notification once you (re)start trexen. 
+We are always busy to optimize our software and add new features and exchanges down the road. In order to stay updates you have to update your trexen. There is a build-in notification system inside of trexen. If we pushed a new update you will receive a notification once you (re)start trexen. 
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628661195486003211/unknown.png)
 
