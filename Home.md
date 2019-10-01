@@ -15,6 +15,8 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
     How to use the [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI)
 
+5. Always stay updated to the latest trexen build [Update your build](https://github.com/Profit-sync/Profit-sync/wiki/Update-your-build)
+
 **Additional Notes:**
 
 For trading BitMEX and Binance at the same time you have to make copies of your Trexen folder and use the same bot license in both. You can only use the licenses twice bitmex/binance binance/binance BitMEX/BitMEX **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
