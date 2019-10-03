@@ -9,43 +9,45 @@ We have 3 different sections inside of the Trexen advanced mode GUI
 2. Active/filled orders
 
 3. Order and orderset menu
-**Read down below all options**
 
 
 
-**Ordering through the trexen advanced mode**
+**Ordering through the Trexen advanced mode**
 ***
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
 
-In the picture above you see the trexen advanced mode ordering menu. Trexen binance has 5 different order types: market, limit, stop market and POT (price order triggers)
+Trexen running with Binance has 5 different order types: market, limit, stop market and POT (price order triggers)
 
-The first 4 are mostly familiar for everyone, those are the orders which are supported by the binance exchange. WIth trexen you can combine multiple limits with stops etc. to play around with trexen you will notice that setting up a trade or configure your tradingview strategy by multiple orders which can be executed on one buy/sell alert from your tradingview strategy. 
+The first 4 are mostly familiar for everyone, those are the orders which are supported by the Binance exchange. 
 
-Most of you all know binance reserves your balance if you set a stop and your not allowed to set 2 different orders with the same balance. That's why trexen has POT orders: Price order trigger orders is already saying what is does, it activates any order or full orderset by reaching a price without touching your trading balance. 
+Most of you all know Binance reserves your balance if you set a stop and your not allowed to set 2 different orders with the same balance. They have recently introduced One Cancel's Other (OCO) orders that allow one limit, one stop, and one TP order, but that still does not allow flexibility to setup multiple TP targets. 
 
-You want to trail or want a stop or a limit or market buy hidden from the binance orderbook you can do it all with POT's 
+That's where Trexen's Price Order Trigger (POT) orders come in: it activates any order or full orderset when reaching a price, without reserving your trading balance. 
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
 
 **Example:**
 
-In the picture above you see a number of orders included 2 POT orders.
+In the picture above you see a number of orders included 2 POT orders. When the orderset is triggered by alert or executed manually from gui,
+
 1. cancel all open order of that pair
-2. limit buy 25% total of 20% of your wallet on the bid price when the order is triggered by alert or executed from gui
-3. limit buy 33% total of 20% of your wallet if the price drops 0.5% from the current price
-4. limit buy 50% total of 20% of your wallet if the price drops 1% from the current price
-5. limit buy 100% total of 20% of your wallet if the price drops 1.5% from the current price
+2. limit buy 25% of a maximum of 20% of your wallet (which equals 5% of your wallet overall) on the bid price 
+3. limit buy 33% of a maximum  of 20% of your wallet if the price drops 0.5% from the current price
+4. limit buy 50% of 20% of your wallet if the price drops 1% from the current price
+5. limit buy 100% of 20% of your wallet if the price drops 1.5% from the current price
 5. POT order: marketsell 100% if it reached 3% below the current price
 6. POT order: activate buy_btc_tp if it reached 3% above the current price
 
-The first 4 are simple we just average down maximal 20% of the total wallet with 25% each buy. If you have 1 btc you tell trexen to trade max. 0.2 btc on that trade in each order you tell trexen to devide the 20% in 5% of your total wallet per limit buy in this example it will be 0.05 btc for each time the percentage from current price is reached.
+The first 4 are simple we just average down our buys using a maximum of 20% of the total wallet, using 25% of that 20% on each buy. 
 
-THe last 2 orders are like ghost orders which binance will never see so your balance is never locked down in a pre-setup take profit sell order or a stop loss order. 
+If you have 1 btc Trexen will trade a max. 0.2 btc, 0.05 btc for each limit buy.
 
-The first POT order tells trexen when the price drops 3% below the current price when triggered the orderset or is executed from the gui to marketsell 100% instantly trexen is watching the market and the prices of all the coins and is very accurate when ever the price cross the price/percentage it will instantly execute your order in this case the marketsell
+The last 2 orders are like ghost orders which will not show up on Binance, but Trexen must be running for these POT orders to work.
 
-The second POT order tells trexen when the price rise 3% below the current price when triggeren the order or is executed from the gui it will activate the next orderset in this cast BUY_BTC_TP
+The first POT order tells Trexen when the price drops 3% below the current price, the orderset is executed to marketsell 100% instantly
+
+The second POT order tells Trexen when the price rises 3% above the current price, it will execute the saved orderset "BUY_BTC_TP"
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628691386316619816/unknown.png)
 
@@ -59,7 +61,7 @@ Now that the price reached 3% above the current price it executed the next order
 
 Now in case of the first orderset where we DCA some order didn't reached and we still have some open buy(DCA) orders it will cancel all those open orders. After it will marketsel(TP)on the ask(to reach this orderset price already moved up 3% from your entry) so you sell 25% with a 3% of profit. After it will sell another 25%(33% from whats left after 1st sell) if the price goes up another 0.5%(total 3.5% from entry) and sell another 25%(50% from whats left after the 2th sell) if the price goes up another 1%. After it will sell another 25%(100% from whats left after the 3th sell) 
 
-Now you executed an full entry and exit strategy within trexen without reserving your balance on your binance account through pot orders. and you take profits between 3% and 4.5% from the first buy out of the first DCA orderset which you can find as example in your own trexen build. 
+Now you executed an full entry and exit strategy within Trexen without reserving your balance on your Binance account through pot orders. and you take profits between 3% and 4.5% from the first buy out of the first DCA orderset which you can find as example in your own Trexen build. 
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628694250422534213/unknown.png)
 
