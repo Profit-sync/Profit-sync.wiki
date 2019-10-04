@@ -45,6 +45,9 @@ There are some more options to enable/disable:
 
 7. Configure your [tradingview extension ](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-Chrome-Extension-(for-TV-alerts)) with your license key, received in your email along with your Trexen download. _Note that the license key for the TradingView extension and the license key for Trexen are **NOT** the same!_
    
+if you have any more questions or run into problems please contact us through our [telegram](https://t.me/Profitsyncsupport) or [discord](https://discord.gg/YqAgBeV) support
+
+
 **Please note:**
 
 **We are always busy with fixes, upgrades, and adding new content/features. It's important to join our [discord server](https://discordapp.com/invite/ZJZPasb) And keep an eye on the #annoucements and #trexen-new-builds sections. In there we will inform you of the latest build releases so you don't miss out on all new features and any potential bugfixes! **
