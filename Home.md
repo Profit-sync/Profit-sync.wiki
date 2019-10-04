@@ -1,7 +1,7 @@
 For more information, ordering or requesting your trial please visit [our website](https://profit-sync.com/)
 
 **Important:**
-Please read the manual thoroughly if you are having problems. Also ensure you are up to date with the latest build from our Discord or Telegram. If you still have problems after taking those steps, contact us in our support groups or though the [website chat](https://profit-sync.com/) 
+Please read the manual thoroughly if you are having problems. Also ensure you are up to date with the latest build from our [telegram](https://t.me/Profitsyncsupport) or [discord](https://discord.gg/YqAgBeV). If you still have problems after taking those steps, contact us in our support groups or though the [website chat](https://profit-sync.com/) 
 
 1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
