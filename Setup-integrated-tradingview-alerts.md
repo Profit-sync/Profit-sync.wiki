@@ -1,0 +1,15 @@
+After you've setup trexen it's time to setup the direct integration for tradingview alerts through webhooks.
+
+1. Copy the www.http://webhook.altcointradingservices.link/webhook/YOURLICENSEHERE (inlcuded your license)
+
+![](https://cdn.discordapp.com/attachments/527800527975612416/629754133141913619/unknown.png)
+
+2. Paste it in your tradingview alert as in the picture. **Setup your alerts you want Trexen to read with **"Webhook URL**.** 
+
+Now you've setup trexen with direct tradingview integration. You will now receive your alerts instantly in your trexen.
+
+You've completed all steps to setup trexen, if you have any more questions or run into problems please contact us through our discord or telegram support
+
+
+
+
