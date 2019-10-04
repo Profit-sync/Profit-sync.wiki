@@ -8,7 +8,7 @@ After you've setup trexen it's time to setup the direct integration for tradingv
 
 Now you've setup trexen with direct tradingview integration. You will now receive your alerts instantly in your trexen.
 
-You've completed all steps to setup trexen, if you have any more questions or run into problems please contact us through our discord or telegram support
+You've completed all steps to setup trexen, if you have any more questions or run into problems please contact us through our [telegram](https://t.me/Profitsyncsupport) or [discord](https://discord.gg/YqAgBeV) support
 
 
 
