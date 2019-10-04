@@ -1,0 +1,27 @@
+Welcome AlhaTradeZone members, 
+
+Order & installation guide:
+
+Head over to [our website](https://profit-sync.com/pricing/) and order a package of choice standard(monthly) pro(6 months) premium(12 months) or lifetime if you order one of the packages through AlphaTradeZone you receive 50% discount on all prices as long as you subscribe. 
+
+Use coupon: alphatradezone to receive the 50% discount 
+
+After you completed your order you'll receive an email with your licenses.
+
+Please follow the next steps to setup trexen and the direct tradingview integration on your alerts.
+
+1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
+
+    Create your [BitMEX api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-BitMEX-API-Keys) **Important: Only enable "Order" permissions, not "Order Cancel"**
+
+2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/Trexen-Installation)
+
+3.  [Tradingview alerts setup](https://github.com/Profit-sync/Profit-sync/wiki/Setup-integrated-tradingview-alerts)
+
+4.  How to use the [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI)
+
+    How to use the [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI)
+
+5. Always stay updated to the latest trexen build [Update your build](https://github.com/Profit-sync/Profit-sync/wiki/Update-your-build)
+
+You're ready now to trade with trexen! for any further questions or help in setting you up please join [profit-sync discord](https://discord.gg/YqAgBeV) or tag us in 
