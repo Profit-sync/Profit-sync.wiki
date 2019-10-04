@@ -9,7 +9,7 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
 2.  [Install and Configure Trexen](https://github.com/Profit-sync/Profit-sync/wiki/Trexen-Installation)
 
-3.  [Chrome Extension/Tradingview Alert Setup](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-Chrome-Extension-(for-TV-alerts))
+3.  [Tradingview alerts setup](https://github.com/Profit-sync/Profit-sync/wiki/Setup-integrated-tradingview-alerts)
 
 4.  How to use the [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI)
 
