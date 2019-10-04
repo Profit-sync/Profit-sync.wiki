@@ -5,7 +5,7 @@
 **Installation Guides**
 
 * [Trexen Installation](https://github.com/Profit-sync/Profit-sync/wiki/Trexen-Installation)
-* [Chrome Extension Installation](https://github.com/Profit-sync/Profit-sync/wiki/Installing-the-tradingview-Extension-(for-TV-alerts))
+* [Tradingview alerts setup](https://github.com/Profit-sync/Profit-sync/wiki/Setup-integrated-tradingview-alerts)
 * [Update your build](https://github.com/Profit-sync/Profit-sync/wiki/Update-your-build)
 * [(Optional) Email Setup](https://github.com/Profit-sync/Profit-sync/wiki/Email-Setup)
 
