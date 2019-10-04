@@ -1,7 +1,7 @@
 For more information, ordering or requesting your trial please visit [our website](https://profit-sync.com/)
 
 **Important:**
-Please read the manual thoroughly if you are having problems. Also ensure you are up to date with the latest build from our [telegram](https://t.me/Profitsyncsupport) or [discord](https://discord.gg/YqAgBeV). If you still have problems after taking those steps, contact us in our support groups or though the [website chat](https://profit-sync.com/) 
+Please read the manual thoroughly if you are having problems. Also, ensure you are up to date with the latest build from our [telegram](https://t.me/Profitsyncsupport) or [discord](https://discord.gg/YqAgBeV). If you still have problems after taking those steps, contact us in our support groups or through the [website chat](https://profit-sync.com/) 
 
 1.  Create your [Binance api keys](https://github.com/Profit-sync/Profit-sync/wiki/How-to-create-your-binance-API-keys).
 
@@ -19,6 +19,6 @@ Please read the manual thoroughly if you are having problems. Also ensure you ar
 
 **Additional Notes:**
 
-For trading BitMEX and Binance at the same time you have to make copies of your Trexen folder and use the same bot license in both. You can only use the licenses twice bitmex/binance binance/binance BitMEX/BitMEX **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
+For trading BitMEX and Binance at the same time, you have to make copies of your Trexen folder and use the same bot license in both. You can only use the licenses twice bitmex/binance binance/binance BitMEX/BitMEX **Please note that if you fill in your license for a 3rd instance your license will be revoked!**
 
 DISCLAIMER: The information provided in this wiki does not constitute investment advice, financial advice, trading advice, or any other sort of legal advice. You should not treat any of the wiki's content as such. Profit-Sync, and any affiliated entities do not recommend that any asset should be bought, sold, or held by you. Nothing on this website should be taken as an offer to buy, sell or hold a cryptocurrency. Do conduct your own due diligence and consult your financial advisor before making any investment decision. Profit-Sync, its affiliates, and its subsidiaries will not be held responsible for the investment decisions you make based on the information published on this wiki.
