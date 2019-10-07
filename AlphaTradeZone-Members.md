@@ -1,4 +1,10 @@
-Welcome AlhaTradeZone members, 
+Welcome, AlhaTradeZone members,
+
+Thank you for choosing the automation of your AlphaTradeZone® trades by partnering with Profit-sync!
+In this short guide, you will find a step-by-step guide on how to completely automate the Cryptocurrency signals you are receiving currently from the various trading tools of AlphaTradeZone® so that you can start making money while you sleep and let us do all the hard work for you! 
+Currently supported exchanges, Binance and BitMEX.
+
+Please take some time and follow the steps below.
 
 Order & installation guide:
 
