@@ -16,7 +16,7 @@ There are 5 different sections inside of the Trexen advanced mode GUI:
 
 **Ordering through the Trexen advanced mode**
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/630805338131529767/Capture4.JPG)
+![](https://cdn.discordapp.com/attachments/524503549686710282/630831948524421120/Capture4.JPG)
 
 This is where you set up your order-sets.  
 
