@@ -1,4 +1,4 @@
-After you've setup trexen it's time to setup the direct integration for tradingview alerts through webhooks.
+After you've setup trexen it's time to setup the direct integration for tradingview alerts through your personal webhook link(can be found in your email)
 
 1. Copy the www.http://webhook.altcointradingservices.link/webhook/YOURLICENSEHERE (inlcuded your license)
 
