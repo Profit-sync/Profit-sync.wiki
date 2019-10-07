@@ -39,6 +39,5 @@ Some of these order types are unique to Trexen, as well as **Trail**, this can b
 
 
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/630805338131529767/Capture4.JPG)
 
 
