@@ -14,7 +14,9 @@ Head over to [our website](https://profit-sync.com/pricing/) and order a package
 
 Use coupon: alphatradezone to receive the 50% discount 
 
-After you completed your order you'll receive an email with your licenses.
+After you completed your order you'll receive an email with your license and webhook link. 
+
+[Download trexen here](https://profit-sync.com/bfd_download/trexen/) or through the downloadable link in your email.
 
 Please follow the next steps to setup trexen and the direct tradingview integration on your alerts.
 
