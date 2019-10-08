@@ -18,7 +18,7 @@
 
 * [Binance advanced mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-advanced-mode-GUI)
 * [Binance simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-simple-mode-GUI)
-* [BitMEX advanced mode GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
+* [BitMEX advanced mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-advanced-mode-GUI)
 * [BitMEX simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Bitmex-easy-GUI)
 
 **Example orders**
