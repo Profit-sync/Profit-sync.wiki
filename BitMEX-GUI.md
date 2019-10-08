@@ -64,13 +64,13 @@ Position Size is the percent of the maximum position you would like to trade, so
  
 **Relative Price** is generally what is used to create the order strings, setting to "0" means executing Limit orders at the Bid price. 
 
-Ticking **Average Entry** will mean the relative price percentage will be off-set from the average entry price rather then the last entry price. This is useful if you enter multiple trades and would like to close at a certain percent above the average entry price. 
+Ticking **Average Entry** will mean the relative price percentage will be off-set from the average entry price rather than the last entry price. This is useful if you enter multiple trades and would like to close at a certain percent above the average entry price. 
 
 **Trail** can be applied to Stop, Limit, Limit Close, and POT order. When enabled on a Limit orders, Trexen will automatically amend the price of the Limit order every 3 seconds, if necessary.
 
 **Wait For Close** can be used for orders if you would like the current position to be closed first before new open orders are executed. 
 
-**Order on Price Trigger (Payload)** is where you input the title of the saved order-set you have already created to be executed when using the POT order type. This will execute a the whole order-set when the price reaches the desired price such as 1% above the entry price. 
+**Order on Price Trigger (Payload)** is where you input the title of the saved order-set you have already created to be executed when using the POT order type. This will execute the whole order-set when the price reaches the desired price such as 1% above the entry price. 
 
 **8. Load Saved Order Set:**
 
