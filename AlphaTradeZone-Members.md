@@ -38,7 +38,7 @@ Please follow the next steps to setup trexen and the direct tradingview integrat
 
 We have some examples order sets on how you could set up combined orders in the advanced mode if you have any questions regarding setting up matching orders to your trading needs, don't hesitate to contact our support through our support discord servers.
 
-Please read through the  [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI) and [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI) to understand how you use trexen for automated trading. It will take some time to understand but after that, it will be easy in usage after you got familiar with the system. Our system is more complex looking but also very advanced compared to our competitors. 
+**Please read** through the  [Binance GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-GUI) and [BitMEX GUI](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-GUI) to understand how you use trexen for automated trading. It will take some time to understand but after that, it will be easy in usage after you got familiar with the system. Our system is more complex looking but also very advanced compared to our competitors. 
 
 You can always set up a bitmex testnet account first and try trexen without spoiling your balance.
 
