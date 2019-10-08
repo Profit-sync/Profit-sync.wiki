@@ -8,11 +8,11 @@ Please take some time and follow the steps below.
 
 [Watch the trexen features video here](https://www.youtube.com/watch?v=lPiVij9FRR4&list=PLv6IfA-tJ0jP4I_YJiaQVp0KE0lz-hwOj&index=3)
 
-Order & installation guide:
+**Order & installation guide:**
 
 Head over to [our website](https://profit-sync.com/pricing/) and order a package of choice standard(monthly) pro(6 months) premium(12 months) or lifetime if you order one of the packages through AlphaTradeZone you receive 50% discount on all prices as long as you subscribe. 
 
-Use coupon: alphatradezone to receive the 50% discount 
+**Use coupon:** alphatradezone to receive the 50% discount 
 
 After you completed your order you'll receive an email with your license and webhook link. 
 
