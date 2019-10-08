@@ -16,7 +16,7 @@
 
 **Using Trexen**
 
-* [Binance advanced mode GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Binance-GUI)
+* [Binance advanced mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-advanced-mode-GUI)
 * [Binance simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-easy-GUI)
 * [BitMEX advanced mode GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
 * [BitMEX simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Bitmex-easy-GUI)
