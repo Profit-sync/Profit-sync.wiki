@@ -22,4 +22,3 @@
 **Trexen orders**
 
 * [Creating orders(sets)](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Create-orderstrings-&-ordersets)
-* [Trailing stops](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Trailing-stops)
