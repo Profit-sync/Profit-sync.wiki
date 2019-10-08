@@ -19,11 +19,9 @@
 * [BitMEX GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
 * [Binance GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Binance-GUI)
 
-**Trexen orders**
-
-* [Creating orders(sets)](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Create-orderstrings-&-ordersets)
 
 **Example orders**
 
+* [Creating orders(sets)](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Create-orderstrings-&-ordersets)
 * [Binance ordersets](https://github.com/Profit-sync/Profit-sync/wiki/Binance-orders)
 * [BitMEX ordersets](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-orders)
