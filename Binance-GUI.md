@@ -72,6 +72,7 @@ Now you have seen some examples on POT's and what you can do with them and next 
 **Trexen overview:**
 
 **1. Balances overview you can track your balances through holdings in btc value or percentages **
+
  - Help enabled: Move over the options to see what they do with some explanation
  - Refresh all data: Refresh your balances and open orders manually
  - Hide zero balances
@@ -79,12 +80,14 @@ Now you have seen some examples on POT's and what you can do with them and next 
  - Total account value
 
 **2. Active/filled order and cancel order menu **
+
  - Selected order: Only the selected order 
  - selected market: All orders for that market
  - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
  - All orders: Cancel every open order 
 
 **3. Order and order-set menu**
+
  - Select market: choose coin and base pair
  - Order type: Limit, Market, Stop Market, Cancel, POT(Price Order Trigger): Choose type or order
  - Max position and position size sliders: Choose how much % of your wallet you want to set for your trade
