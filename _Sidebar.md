@@ -16,10 +16,10 @@
 
 **Using Trexen**
 
-* [Binance advanced GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Binance-GUI)
-* [Binance easy GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-easy-GUI)
-* [BitMEX advanced GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
-* [BitMEX easy GUI](https://github.com/Profit-sync/Profit-sync/wiki/Bitmex-easy-GUI)
+* [Binance advanced mode GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Binance-GUI)
+* [Binance simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Binance-easy-GUI)
+* [BitMEX advanced mode GUI](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/BitMEX-GUI)
+* [BitMEX simple mode GUI](https://github.com/Profit-sync/Profit-sync/wiki/Bitmex-easy-GUI)
 
 **Example orders**
 
