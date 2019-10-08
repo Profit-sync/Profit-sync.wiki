@@ -19,9 +19,9 @@ We have 3 different sections inside of the Trexen advanced mode GUI
 
 Trexen running with Binance has 5 different order types: market, limit, stop market and POT (price order triggers)
 
-The first 4 are mostly familiar for everyone, those are the orders which are supported by the Binance exchange. 
+The first 4 are mostly familiar to everyone, those are the orders which are supported by the Binance exchange. 
 
-Most of you all know Binance reserves your balance if you set a stop and you're not allowed to set 2 different orders with the same balance. They have recently introduced One Cancel's Other (OCO) orders that allow one limit, one-stop, and one TP order, but that still does not allow flexibility to set up multiple TP targets. 
+Most of you all know Binance reserves your balance if you set a stop and you're not allowed to set 2 different orders with the same balance. They have recently introduced One Cancels Other (OCO) orders that allow one limit, one-stop, and one TP order, but that still does not allow flexibility to set up multiple TP targets. 
 
 That's where Trexen's Price Order Trigger (POT) orders come in: it activates any order or full order set when reaching a price, without reserving your trading balance. 
 
@@ -31,7 +31,7 @@ That's where Trexen's Price Order Trigger (POT) orders come in: it activates any
 
 In the picture above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
 
-1. cancel all open order of that pair
+1. cancel all open orders of that pair
 2. limit buy 25% of a maximum of 20% of your wallet (which equals 5% of your wallet overall) on the bid price 
 3. limit buy 33% of a maximum  of 20% of your wallet if the price drops 0.5% from the current price
 4. limit buy 50% of 20% of your wallet if the price drops 1% from the current price
@@ -76,7 +76,7 @@ Trexen overview:
  - Refresh all data: Refresh your balances and open orders manually
  - Hide zero balances
  - Total in order orders balances
- - Total account vallue
+ - Total account value
 
 2. Active/filled order and cancel order menu 
  - Selected order: Only the selected order 
@@ -84,20 +84,19 @@ Trexen overview:
  - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
  - All orders: Cancel every open order 
 
-3. Order and orderset menu
+3. Order and order-set menu
  - Select market: choose coin and base pair
  - Order type: Limit, Market, Stop Market, Cancel, POT(Price Order Trigger): Choose type or order
  - Max position and position size sliders: Choose how much % of your wallet you want to set for your trade
  - Side: Buy/sell Long/Short above/below
  - Absolute price/relative price: Choose the price you want to buy or a percentage above or below the current price when 
    the order gets executed
- - Order on price trigger(payload): Select orderstring or saved orderset for your pot orders which you want to trigger on 
-   your choosen absolute or relative price above or below the current price
+ - Order on price trigger(payload): Select order-string or saved order-set for your pot orders which you want to trigger on your chosen absolute or relative price above or below the current price
  - Trail: Check if you want your stop market or POT order to trail above or below the current price
- - Orderstring: This is what the bot will read if you want to use one single order you can copy/paste this in your 
-   tradingview alert or create a combination of orderstrings and save it into a orderset
- - Orderset: Here you can see all your orderstrings if you combine them to one orderset
- - Load saved order set: Drop down menu of all your saved ordersets 
+ - Order-string: This is what the bot will read if you want to use one single order you can copy/paste this in your 
+   Tradingview alert or create a combination of order-strings and save it into a order-set
+ - Order-set: Here you can see all your order-strings if you combine them to one order-set
+ - Load saved order set: Drop down menu of all your saved order-sets 
  - Liquidate assets: Panic sell all your holdings into BTC, ETH, BNB or USDT
- - Place order(s): - Current order: Only one orderstring
-                   - Full orderset: Execute all your orders at once
+ - Place order(s): - Current order: Only one order-string
+                   - Full order-set: Execute all your orders at once
