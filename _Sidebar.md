@@ -26,3 +26,4 @@
 **Example orders**
 
 * [Binance ordersets](https://github.com/Profit-sync/Profit-sync/wiki/Binance-orders)
+* [BitMEX ordersets](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-orders)
