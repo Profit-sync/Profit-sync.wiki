@@ -22,3 +22,7 @@
 **Trexen orders**
 
 * [Creating orders(sets)](https://github.com/Altcointradingservices/Altcoin-trading-services/wiki/Create-orderstrings-&-ordersets)
+
+**Example orders**
+
+* [Binance ordersets](https://github.com/Profit-sync/Profit-sync/wiki/Binance-orders)
