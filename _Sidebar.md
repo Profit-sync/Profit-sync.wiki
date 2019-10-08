@@ -18,9 +18,6 @@
 
 * [Binance advanced mode](https://github.com/Profit-sync/Profit-sync/wiki/Binance-advanced-mode-GUI)
 * [BitMEX advanced mode](https://github.com/Profit-sync/Profit-sync/wiki/BitMEX-advanced-mode-GUI)
-
-
-
 * [Binance simple mode](https://github.com/Profit-sync/Profit-sync/wiki/Binance-simple-mode-GUI)
 * [BitMEX simple mode](https://github.com/Profit-sync/Profit-sync/wiki/Bitmex-simple-mode-GUI)
 
