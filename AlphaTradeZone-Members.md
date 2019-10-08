@@ -35,3 +35,5 @@ Please follow the next steps to setup trexen and the direct tradingview integrat
 5. Always stay updated to the latest trexen build [Update your build](https://github.com/Profit-sync/Profit-sync/wiki/Update-your-build)
 
 You're ready now to trade with trexen! for any further questions or help in setting you up please join [profit-sync discord](https://discord.gg/YqAgBeV) or tag us in [AlphaTradeZone discord](https://discord.gg/Pc5QbzS)
+
+Don't forget to subscribe as an [affiliate](https://profit-sync.com/affiliate-home/affiliate-login/) and  refer your friend to receive 25% back on all the sales made through your affiliate link 
