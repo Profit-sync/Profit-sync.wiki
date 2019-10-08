@@ -1,7 +1,6 @@
+**Order-set Example:**
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
-
-**Example:**
 
 In the picture above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
 
