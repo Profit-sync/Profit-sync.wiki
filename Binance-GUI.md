@@ -71,7 +71,7 @@ Now you have seen some examples on POT's and what you can do with them and next 
 
 **Trexen overview:**
 
-**1. Balances overview you can track your balances through holdings in btc value or percentages **
+**1. Balances overview you can track your balances through holdings in btc value or percentages**
 
  - Help enabled: Move over the options to see what they do with some explanation
  - Refresh all data: Refresh your balances and open orders manually
@@ -79,7 +79,7 @@ Now you have seen some examples on POT's and what you can do with them and next 
  - Total in order orders balances
  - Total account value
 
-**2. Active/filled order and cancel order menu **
+**2. Active/filled order and cancel order menu**
 
  - Selected order: Only the selected order 
  - selected market: All orders for that market
