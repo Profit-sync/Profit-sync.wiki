@@ -27,14 +27,19 @@ Chose the Binance pair such as BTCUSDT or ETHUSDT.
 
 Trexen running with Binance has 5 different order types: 
 
-**Market:** Open a position at current market price with higher fees 
-**Limit:** Open a position at desired price with lower fees, but may not fill at that price (Addition of Trail is recommended)
-**Stop Market:** Set a stop-loss to close a position quickly at market price with higher fees
-**POT:** Price order triggers execute a full order specified in the "Order on price trigger (Payload)" set once a certain price has been reached
+**- Market:** Open a position at current market price with higher fees 
+
+**- Limit:** Open a position at desired price with lower fees, but may not fill at that price (Addition of Trail is recommended)
+
+**- Stop Market:** Set a stop-loss to close a position quickly at market price with higher fees
+
+**- Cancel all orders:** Cancel all pending orders, ideal before executing a new order-set
+
+**- POT:** Price order triggers execute a full order specified in the "Order on price trigger (Payload)" set once a certain price has been reached
 
 The first 4 are mostly familiar to everyone, those are the orders which are supported by the Binance exchange. 
 
-Most of you all know Binance reserves your balance if you set a stop and you're not allowed to set 2 different orders with the same balance. They have recently introduced One Cancels Other (OCO) orders that allow one limit, one-stop, and one TP order, but that still does not allow flexibility to set up multiple TP targets. 
+Binance reserves your balance if you set a stop and you're not allowed to set 2 different orders with the same balance. They have recently introduced One Cancels Other (OCO) orders that allow one limit, one-stop, and one TP order, but that still does not allow flexibility to set up multiple TP targets. 
 
 That's where Trexen's Price Order Trigger (POT) orders come in: it activates any order or full order set when reaching a price, without reserving your trading balance.
 
