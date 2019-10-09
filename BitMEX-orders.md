@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/524503549686710282/631439834665451520/Capture12.JPG)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631451101153198081/Capture12.JPG)
 
 The Trexen download folder comes with the following preset order configurations. These can be customised to personal preference and re-saved with a new name.   
 
