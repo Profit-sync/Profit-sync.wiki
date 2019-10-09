@@ -8,6 +8,15 @@ The Trexen download folder comes with the following preset order configurations.
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631486038715531264/Capture22.JPG)
 
+In the image above there are 7 orders in the BTC_LONG set:
+- Cancel all open orders for that pair
+- Market close 100% of any open short positions at the ask price
+- Market buy 100% of a maximum of 15% of your wallet (which equals 15% of your overall wallet) at the ask price. Wait for close has been enabled which allows the short to close before the market buy is executed 
+- Limit close 25% of of the long position at 1% above the asking price 
+- Limit close 25% of of the long position at 2% above the asking price 
+- Limit close 25% of of the long position at 3% above the asking price 
+- Stop-loss at market price the maximum position held at 3% below the entry price
+
 2.
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631486043652096011/Capture23.JPG)
@@ -26,11 +35,11 @@ The Trexen download folder comes with the following preset order configurations.
 
 
 
-**Further Binance oder-set advanced information:** 
+**Further Binance order-set advanced information:** 
 
-_(Please replace image if this is important) _
+_(Please replace image if this is important, the below needs to be updated for clarity)_
 
-In the image above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
+In the image above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from GUI,
 
 1. cancel all open orders of that pair
 2. limit buy 25% of a maximum of 20% of your wallet (which equals 5% of your wallet overall) on the bid price 
