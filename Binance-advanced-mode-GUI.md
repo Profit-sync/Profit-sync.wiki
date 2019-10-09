@@ -2,6 +2,7 @@
 
 ![](https://cdn.discordapp.com/attachments/524503549686710282/631486021535793163/Capture21.JPG)
 
+
 There are 3 different sections inside of the Trexen advanced mode GUI:
 
 1. Balance overview
@@ -9,6 +10,7 @@ There are 3 different sections inside of the Trexen advanced mode GUI:
 2. Active/filled orders
 
 3. Order and order set menu
+
 
 **1. Balances overview:** You can track your balances through holdings in btc value or percentages**
 
@@ -18,12 +20,14 @@ There are 3 different sections inside of the Trexen advanced mode GUI:
  - Total in order orders balances
  - Total account value
 
+
 **2. Active/filled orders and cancel order menu:**
 
  - Selected order: Only the selected order 
  - selected market: All orders for that market
  - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
  - All orders: Cancel every open order 
+
 
 **3. Order and order set menu**
 ***
@@ -67,7 +71,6 @@ This is a slider for the maximum position you want to use as a percentage of the
 **5. Position Size:**
 
 Position Size is the percent of the maximum position you would like to trade, so setting to 33.3% means Trexen will use 33.3% of the 25% max position. This approximately be 8.33% of the entire wallet balance per trade.
-
 
 **6. Absolute price/relative price:**
 
