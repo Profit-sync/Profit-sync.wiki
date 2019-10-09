@@ -2,7 +2,7 @@ After you've setup Trexen it's time to setup the direct integration for TradingV
 
 1. Copy the link given in your email http://www.profit-sync.com/webhook/YOURLICENSEHERE
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/629754133141913619/unknown.png)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631584276688928799/unknown.png)
 
 2. Paste it in your tradingview alert as in the picture. **Setup your alerts you want Trexen to read with **"Webhook URL**.** 
 
