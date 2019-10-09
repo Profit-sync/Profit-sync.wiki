@@ -85,6 +85,7 @@ Position Size is the percent of the maximum position you would like to trade, so
 **Order-string** is what the bot will read if you want to use one single order you can copy/paste this in your Tradingview alert or create a combination of order-strings and save it into a order-set
 
 **7. Load saved order set:** Drop down menu of all your saved order-sets 
+
 **8. Liquidate assets:** Panic sell all your holdings into BTC, ETH, BNB or USDT
 
 **Place order(s):** - Current order: Only one order-string
