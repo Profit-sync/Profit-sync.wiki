@@ -4,30 +4,50 @@
 
 The Trexen download folder comes with the following preset order configurations. These can be customised to personal preference and re-saved with a new name. Each order-sets can be triggered via an alert or manually with one click in the GUI.
 
-**1. Buy Open Order-set Example:**
+**1. Buy Order-set Example:**
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631486038715531264/Capture22.JPG)
 
-In the image above there are 7 orders in the BTC_LONG set:
+In the image above there are 6 orders in the BUY_BNB set:
 - Cancel all open orders for that pair
-- Market close 100% of any open short positions at the ask price
-- Market buy 100% of a maximum of 15% of your wallet (which equals 15% of your overall wallet) at the ask price. Wait for close has been enabled which allows the short to close before the market buy is executed 
-- Limit close 25% of of the long position at 1% above the asking price 
-- Limit close 25% of of the long position at 2% above the asking price 
-- Limit close 25% of of the long position at 3% above the asking price 
-- Stop-loss at market price the maximum position held at 3% below the entry price
+- Market buy 11% of a maximum of 15% of your wallet at the ask price(which equals 1.65% of your overall wallet) 
+- Limit buy 22% of a maximum of 15% of your wallet at 1% above the asking price (which equals 3.3% of your overall wallet)
+- Limit buy 66% of a maximum of 15% of your wallet at 1% above the asking price (which equals 9.9% of your overall wallet)
+- Stop-loss at market price 100% of of the position at 5% below the asking price 
+- Payload order on trigger (POT) to be executed 3% above the entry price. In this case the sell order set is triggered (SELL_BNB)
 
-2.
-
-![](https://media.discordapp.net/attachments/524503549686710282/631486043652096011/Capture23.JPG)
-
-3.
+**2. Sell Order-set Example:**
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631486055417118731/Capture24.JPG)
 
-4.
+In the image above there are 4 orders in the SELL_BNB set:
+- Cancel all open orders for that pair
+- Market sell 50% of any open long positions at the ask price
+- Stop-loss at market price 50% of the position held at 3% below the current price, trail is enabled so this will rise with the price 
+- Stop-loss at market price 50% of the position held at 6% below the current price, trail is enabled so this will rise with the price 
+
+**3. Buy Order-set Example 2:**
+
+![](https://media.discordapp.net/attachments/524503549686710282/631486043652096011/Capture23.JPG)
+
+In the image above there are 6 orders in the BUY_BNB_2 set:
+- Cancel all open orders for that pair
+- Market buy 11% of a maximum of 15% of your wallet at the ask price(which equals 1.65% of your overall wallet) 
+- Payload order on trigger (POT) to be executed 1% below the entry price. In this case........
+- Payload order on trigger (POT) to be executed 3% below the entry price. In this case........ 
+- Payload order on trigger (POT) to be executed 5% below the entry price. In this case........ 
+- Payload order on trigger (POT) to be executed 3% above the entry price. In this case the full SELL_BNB_2 is triggered
+
+
+**4. Sell Order-set Example:**
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631486064871342080/Capture25.JPG)
+
+In the image above there are 4 orders in the SELL_BNB set:
+- Cancel all open orders for that pair
+- Market sell 50% of any open long positions at the ask price
+- Payload order on trigger (POT) to be executed 3% below the entry price. In this case........ 
+- Payload order on trigger (POT) to be executed 6% below the entry price. In this case........ 
 
 
 
