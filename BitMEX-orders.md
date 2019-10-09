@@ -87,7 +87,7 @@ In the image above there are 5 orders in the BTC_SHORT_TP set:
 
 This order-set is also used as a Payload order on trigger (POT) in the following example.  
 
-**4. Short Open Dollar-Cost Averaging Order-set Example:**
+**8. Short Open Dollar-Cost Averaging Order-set Example:**
 
 ![](https://media.discordapp.net/attachments/524503549686710282/631439916596985896/Capture19.JPG?width=906&height=676)
 
