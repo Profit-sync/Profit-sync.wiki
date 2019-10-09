@@ -1,8 +1,8 @@
 **Binance graphical user interface**
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/558263898269024257/unknown.png)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631486021535793163/Capture21.JPG)
 
-We have 3 different sections inside of the Trexen advanced mode GUI:
+There are 3 different sections inside of the Trexen advanced mode GUI:
 
 1. Balance overview
 
@@ -10,12 +10,27 @@ We have 3 different sections inside of the Trexen advanced mode GUI:
 
 3. Order and order set menu
 
+**Trexen overview:**
 
+**1. Balances overview you can track your balances through holdings in btc value or percentages**
+
+ - Help enabled: Move over the options to see what they do with some explanation
+ - Refresh all data: Refresh your balances and open orders manually
+ - Hide zero balances
+ - Total in order orders balances
+ - Total account value
+
+**2. Active/filled order and cancel order menu**
+
+ - Selected order: Only the selected order 
+ - selected market: All orders for that market
+ - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
+ - All orders: Cancel every open order 
 
 **Ordering through the Trexen advanced mode**
 ***
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631486027789238303/Capture21.5.jpg)
 
 This is where you set up your order-sets which will be executed via the API keys on Binance.
 
@@ -43,38 +58,34 @@ Binance reserves your balance if you set a stop and you're not allowed to set tw
 
 That's where Trexen's Price Order Trigger (POT) orders come in: it activates any order or full order set when reaching a price, without reserving your trading balance.
 
+**3. Side:** 
 
-**Trexen overview:**
+Buy/sell Long/Short above/below
 
-**1. Balances overview you can track your balances through holdings in btc value or percentages**
+**4. Max Position:**
 
- - Help enabled: Move over the options to see what they do with some explanation
- - Refresh all data: Refresh your balances and open orders manually
- - Hide zero balances
- - Total in order orders balances
- - Total account value
+This is a slider for the maximum position you want to use as a percentage of the wallet balance, so setting to 25% means Trexen could use up to 25% of the entire balance.
 
-**2. Active/filled order and cancel order menu**
+**5. Position Size:**
 
- - Selected order: Only the selected order 
- - selected market: All orders for that market
- - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
- - All orders: Cancel every open order 
+Position Size is the percent of the maximum position you would like to trade, so setting to 33.3% means Trexen will use 33.3% of the 25% max position. This approximately be 8.33% of the entire wallet balance per trade.
 
-**3. Order and order-set menu**
 
- - Select market: choose coin and base pair
- - Order type: Limit, Market, Stop Market, Cancel, POT(Price Order Trigger): Choose type or order
- - Max position and position size sliders: Choose how much % of your wallet you want to set for your trade
- - Side: Buy/sell Long/Short above/below
- - Absolute price/relative price: Choose the price you want to buy or a percentage above or below the current price when 
-   the order gets executed
- - Order on price trigger(payload): Select order-string or saved order-set for your pot orders which you want to trigger on your chosen absolute or relative price above or below the current price
- - Trail: Check if you want your stop market or POT order to trail above or below the current price
- - Order-string: This is what the bot will read if you want to use one single order you can copy/paste this in your 
-   Tradingview alert or create a combination of order-strings and save it into a order-set
- - Order-set: Here you can see all your order-strings if you combine them to one order-set
- - Load saved order set: Drop down menu of all your saved order-sets 
- - Liquidate assets: Panic sell all your holdings into BTC, ETH, BNB or USDT
- - Place order(s): - Current order: Only one order-string
-                   - Full order-set: Execute all your orders at once
+**6. Absolute price/relative price:**
+
+**Absolute Price** can be used when you would like the trade to execute at a specific price. For this you can also use Simple mode as there are more features there.
+
+**Relative Price** is generally what is used to create the order strings, setting to "0" means executing Limit orders at the Bid price.
+
+**Trail** can be applied to Stop, Limit, Limit Close, and POT order. When enabled on a Limit orders, Trexen will automatically amend the price of the Limit order every 3 seconds, if necessary.
+
+**Order on Price Trigger (Payload)** is where you input the title of the saved order-set you have already created to be executed when using the POT order type. This will execute the whole order-set when the price reaches the desired price such as 1% above the entry price.
+
+**Order-string** is what the bot will read if you want to use one single order you can copy/paste this in your Tradingview alert or create a combination of order-strings and save it into a order-set
+
+**7. Load saved order set:** Drop down menu of all your saved order-sets 
+**8. Liquidate assets:** Panic sell all your holdings into BTC, ETH, BNB or USDT
+
+**Place order(s):** - Current order: Only one order-string
+                    - Full order-set: Execute all your orders at once
+
