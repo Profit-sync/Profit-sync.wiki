@@ -1,8 +1,33 @@
-**Order-set Example:**
+**Order setup location in the user interface**
 
-![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631493354059989012/Capture26.jpg)
 
-In the picture above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
+The Trexen download folder comes with the following preset order configurations. These can be customised to personal preference and re-saved with a new name. Each order-sets can be triggered via an alert or manually with one click in the GUI.
+
+**1. Buy Open Order-set Example:**
+
+![](https://media.discordapp.net/attachments/524503549686710282/631486038715531264/Capture22.JPG)
+
+2.
+
+![](https://media.discordapp.net/attachments/524503549686710282/631486043652096011/Capture23.JPG)
+
+3.
+
+![](https://media.discordapp.net/attachments/524503549686710282/631486055417118731/Capture24.JPG)
+
+4.
+
+![](https://media.discordapp.net/attachments/524503549686710282/631486064871342080/Capture25.JPG)
+
+
+
+
+
+
+
+
+In the image above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
 
 1. cancel all open orders of that pair
 2. limit buy 25% of a maximum of 20% of your wallet (which equals 5% of your wallet overall) on the bid price 
