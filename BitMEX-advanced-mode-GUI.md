@@ -26,7 +26,7 @@ Chose the Bitmex pair such as XBTUSD or ETHUSD.
 
 **2. Leverage:**
 
-Set the amount to be leveraged by and click set. For Cross leverage set to "0".
+Type the amount to be leveraged by and click set. For Cross leverage set to "0".
 This does not need to be done every time you create an order string. 
 
 **3. Order types:**
