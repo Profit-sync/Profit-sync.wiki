@@ -17,7 +17,20 @@ We have 3 different sections inside of the Trexen advanced mode GUI:
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/628685425204264981/unknown.png)
 
-Trexen running with Binance has 5 different order types: market, limit, stop market and POT (price order triggers)
+This is where you set up your order-sets which will be executed via the API keys on Binance.
+
+**1. Market:**
+
+Chose the Binance pair such as BTCUSDT or ETHUSDT.
+
+**2. Order types:**
+
+Trexen running with Binance has 5 different order types: 
+
+**Market:** Open a position at current market price with higher fees 
+**Limit:** Open a position at desired price with lower fees, but may not fill at that price (Addition of Trail is recommended)
+**Stop Market:** Set a stop-loss to close a position quickly at market price with higher fees
+**POT:** Price order triggers execute a full order specified in the "Order on price trigger (Payload)" set once a certain price has been reached
 
 The first 4 are mostly familiar to everyone, those are the orders which are supported by the Binance exchange. 
 
