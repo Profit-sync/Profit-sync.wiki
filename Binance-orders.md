@@ -26,6 +26,9 @@ The Trexen download folder comes with the following preset order configurations.
 
 
 
+**Further Binance oder-set advanced information:** 
+
+_(Please replace image if this is important) _
 
 In the image above you see several orders included 2 POT orders. When the order set is triggered by an alert or executed manually from gui,
 
