@@ -1,6 +1,22 @@
-**Order-set Example:**
+![](https://cdn.discordapp.com/attachments/524503549686710282/631439834665451520/Capture12.JPG)
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/631123347043778574/Capture9.JPG)
+The Trexen download folder comes with the following preset order configurations. These can be customised to personal preference and re-saved with a new name.   
+
+**1. Long Open Order-set Example:**
+
+![](https://media.discordapp.net/attachments/524503549686710282/631439844731518996/Capture13.JPG?width=887&height=676)
+
+In the image above there are 
+
+**2. Long Close Order-set Example:**
+
+![](https://media.discordapp.net/attachments/524503549686710282/631439856484089866/Capture14.JPG?width=885&height=676)
+
+In the image above there are 
+
+**3. Long Open Dollar-Cost Averaging Order-set Example:**
+
+![](https://media.discordapp.net/attachments/524503549686710282/631439868882583572/Capture15.JPG?width=905&height=676)
 
 In the image above there are 7 orders in the order-set which could be triggered via an alert or manually with one click on the GUI:
 - Cancel all open orders for that pair
@@ -11,9 +27,11 @@ In the image above there are 7 orders in the order-set which could be triggered 
 - Stop-loss at market price the maximum position held at 3% below the entry price
 - Payload order on trigger (POT) to be executed 1% above the entry price. In this case the full take profit order-set previously created is triggered (BTC_LONG_TP)
 
-**Example of Payload order on trigger (POT)**
+**4. Long Take-profit Order-set Example:**
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/631133015074013188/Capture10.JPG)
+This order-set is also used as a Payload order on trigger (POT) in the previous example.  
+
+![](https://media.discordapp.net/attachments/524503549686710282/631439881716891648/Capture16.JPG?width=906&height=676)
 
 Once 1% above the entry price has been reached the above order-set is executed:
 - Cancel all open orders for that pair 
@@ -21,5 +39,9 @@ Once 1% above the entry price has been reached the above order-set is executed:
 - Limit close 25% of the position at the ask price
 - Limit close 25% of the position at 1% above the ask price 
 - Limit close 25% of the position at 2% above the ask price 
+
+
+
+**Summary**
 
 The number of combinations of order-sets and POT orders is endless to suit every trading style
