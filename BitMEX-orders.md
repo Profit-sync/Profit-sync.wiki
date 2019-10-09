@@ -31,7 +31,6 @@ In the image above there are 3 orders in the BTC_LONG_CLOSE set:
 ![](https://media.discordapp.net/attachments/524503549686710282/631439881716891648/Capture16.JPG?width=906&height=676)
 
 In the image above there are 5 orders in the BTC_LONG_TP set:
-Once 1% above the entry price has been reached the above order-set is executed:
 - Cancel all open orders for that pair 
 - Break even stop to close 100% of the position at 0% profit in-case the price retraces
 - Limit close 25% of the position at the ask price
