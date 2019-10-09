@@ -44,15 +44,15 @@ Chose the Binance pair such as BTCUSDT or ETHUSDT.
 
 Trexen running with Binance has 5 different order types: 
 
--**Market:** Open a position at current market price with higher fees 
+* **Market:** Open a position at current market price with higher fees 
 
--**Limit:** Open a position at desired price with lower fees, but may not fill at that price (Addition of Trail is recommended)
+* **Limit:** Open a position at desired price with lower fees, but may not fill at that price (Addition of Trail is recommended)
 
--**Stop Market:** Set a stop-loss to close a position quickly at market price with higher fees
+* **Stop Market:** Set a stop-loss to close a position quickly at market price with higher fees
 
--**Cancel all orders:** Cancel all pending orders, ideal before executing a new order-set
+* **Cancel all orders:** Cancel all pending orders, ideal before executing a new order-set
 
--**POT:** Price order triggers execute a full order specified in the "Order on price trigger (Payload)" set once a certain price has been reached
+* **POT:** Price order triggers execute a full order specified in the "Order on price trigger (Payload)" set once a certain price has been reached
 
 (The first 4 are mostly familiar to everyone, those are the orders which are supported by the Binance exchange.) 
 
