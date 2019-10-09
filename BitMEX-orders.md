@@ -1,4 +1,4 @@
-**Order location in the user interface**
+**Order setup location in the user interface**
 
 ![](https://cdn.discordapp.com/attachments/524503549686710282/631451101153198081/Capture12.JPG)
 
