@@ -10,9 +10,7 @@ There are 3 different sections inside of the Trexen advanced mode GUI:
 
 3. Order and order set menu
 
-**Trexen overview:**
-
-**1. Balances overview you can track your balances through holdings in btc value or percentages**
+**1. Balances overview:** You can track your balances through holdings in btc value or percentages**
 
  - Help enabled: Move over the options to see what they do with some explanation
  - Refresh all data: Refresh your balances and open orders manually
@@ -20,7 +18,7 @@ There are 3 different sections inside of the Trexen advanced mode GUI:
  - Total in order orders balances
  - Total account value
 
-**2. Active/filled order and cancel order menu**
+**2. Active/filled orders and cancel order menu:**
 
  - Selected order: Only the selected order 
  - selected market: All orders for that market
