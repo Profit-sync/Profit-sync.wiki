@@ -27,7 +27,7 @@ There are 3 different sections inside of the Trexen advanced mode GUI:
  - Selected asset: Cancel every limit, market, market stop, cancel or POT orders
  - All orders: Cancel every open order 
 
-**Ordering through the Trexen advanced mode**
+**3. Order and order set menu**
 ***
 
 ![](https://cdn.discordapp.com/attachments/524503549686710282/631486027789238303/Capture21.5.jpg)
