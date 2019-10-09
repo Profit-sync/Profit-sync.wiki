@@ -1,6 +1,6 @@
 After you've setup Trexen it's time to setup the direct integration for TradingViewalerts through your personal webhook link(can be found in your email)
 
-1. Copy the www.http://webhook.altcointradingservices.link/webhook/YOURLICENSEHERE
+1. Copy the link given in your email http://www.profit-sync.com/webhook/YOURLICENSEHERE
 
 ![](https://cdn.discordapp.com/attachments/527800527975612416/629754133141913619/unknown.png)
 
