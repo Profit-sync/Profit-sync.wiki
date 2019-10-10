@@ -1,6 +1,6 @@
 **Trexen for Bitmex**
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/630800787295174676/Capture3.JPG)
+![](https://cdn.discordapp.com/attachments/524503549686710282/631714280844034049/Capture3.jpg)
 
 There are 5 different sections inside of the Trexen advanced mode GUI:
 
