@@ -1,6 +1,6 @@
 **Trexen for Bitmex**
 
-
+![](https://cdn.discordapp.com/attachments/524503549686710282/630800787295174676/Capture3.JPG)
 
 There are 5 different sections inside of the Trexen advanced mode GUI:
 
@@ -16,7 +16,7 @@ There are 5 different sections inside of the Trexen advanced mode GUI:
 
 **Ordering through the Trexen advanced mode**
 
-![](https://cdn.discordapp.com/attachments/524503549686710282/631714280844034049/Capture3.jpg)
+![](https://camo.githubusercontent.com/9ce4dc7ffc15f4aaa76a9f9b57d9f5d73b68c65f/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3532343530333534393638363731303238322f3633303833313934383532343432313132302f43617074757265342e4a5047)
 
 This is where you set up your order-sets which will be executed via the API keys on Bitmex. 
  
