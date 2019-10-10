@@ -1,4 +1,4 @@
-**Trexen for Bitmex graphical user interface**
+**Trexen for Bitmex**
 
 ![](https://cdn.discordapp.com/attachments/524503549686710282/630800787295174676/Capture3.JPG)
 
