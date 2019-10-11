@@ -4,6 +4,8 @@
 
 2. Unzip the files into the desired directory **Important always place the files into one folder on your desktop**
 
+Trexen is required to be on for automated trading, we recommend using a VPS located close to the exchange for fast order execution. 
+
 ![](https://cdn.discordapp.com/attachments/527800527975612416/608981106410127385/unknown.png)
 
 After opening the zip file transfer all files into your folder exactly like this
